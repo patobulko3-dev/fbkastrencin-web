@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T14:04:49.944Z",
+ "updated": "2026-11-28T22:06:13.290Z",
  "season": "2026/27",
  "cats": {
   "muzi": {
@@ -8,16 +8,6 @@
    "photo": "img/b/muzi.jpg",
    "league": "Florbalová extraliga mužov",
    "played": [
-    [
-     "9.10.",
-     "FBC Grasshoppers AC UNIZA Žilina",
-     "5:3",
-     "P",
-     "Športové centrum Žilinskej univerzity",
-     0,
-     "2026-10-09",
-     "1241/137206"
-    ],
     [
      "11.10.",
      "FBK Nižná",
@@ -67,18 +57,19 @@
      1,
      "2026-11-21",
      "1241/137238"
+    ],
+    [
+     "28.11.",
+     "Oxdog Snipers Bratislava",
+     "7:8",
+     "P",
+     "ARENA OSTROV",
+     1,
+     "2026-11-28",
+     "1241/137243"
     ]
    ],
    "next": [
-    [
-     "28.11.",
-     "So",
-     "19:00",
-     "Oxdog Snipers Bratislava",
-     "ARENA OSTROV",
-     1,
-     "2026-11-28"
-    ],
     [
      "19.12.",
      "So",
@@ -105,28 +96,37 @@
      "t.b.a.",
      1,
      "2027-01-09"
+    ],
+    [
+     "16.1.",
+     "So",
+     "17:50",
+     "Tsunami Záhorská Bystrica",
+     "Tsunami Aréna",
+     0,
+     "2027-01-16"
     ]
    ],
    "table": [
     [
      "Oxdog Snipers Bratislava",
-     10,
-     "80:38",
-     27,
+     11,
+     "88:45",
+     30,
      0
     ],
     [
      "1. FBC Trenčín",
-     10,
-     "83:54",
-     23,
+     11,
+     "92:61",
+     26,
      0
     ],
     [
      "ŠK LIDO Prírodovedec Ružinov",
-     10,
-     "72:59",
-     19,
+     11,
+     "80:61",
+     22,
      0
     ],
     [
@@ -138,17 +138,10 @@
     ],
     [
      "Florbalový klub AS Trenčín",
-     10,
-     "60:46",
+     11,
+     "67:54",
      17,
      1
-    ],
-    [
-     "Tsunami Záhorská Bystrica",
-     10,
-     "55:52",
-     16,
-     0
     ],
     [
      "FaBK ATU Košice",
@@ -158,43 +151,50 @@
      0
     ],
     [
+     "Tsunami Záhorská Bystrica",
+     11,
+     "60:60",
+     16,
+     0
+    ],
+    [
      "VŠK FTVŠ UK Hurikán Bratislava",
-     10,
-     "68:64",
+     11,
+     "75:73",
      15,
      0
     ],
     [
      "FBC Predator Sabinov",
-     10,
-     "50:66",
      11,
+     "58:71",
+     14,
      0
     ],
     [
      "FK Florko Košice",
-     10,
-     "53:75",
+     11,
+     "55:79",
      11,
      0
     ],
     [
      "FBK Nižná",
-     10,
-     "48:80",
-     6,
+     11,
+     "52:82",
+     9,
      0
     ],
     [
      "DTF team Detva Joxers",
-     10,
-     "38:101",
+     11,
+     "40:109",
      1,
      0
     ]
    ],
    "place": "5.",
-   "score": "60:46",
+   "score": "67:54",
    "pts": 17,
    "zones": true
   },
@@ -1102,22 +1102,28 @@
    [
     "EŠTOK, Tomáš",
     [
-     "6",
+     "7",
      "0",
-     "4,86",
-     "84,56 %",
-     "136",
-     "21",
-     "115",
-     "259:11",
+     "5,45",
+     "83,04 %",
+     "171",
+     "29",
+     "142",
+     "319:11",
      "3",
-     "3"
+     "4"
     ],
     [
-     "Extraliga|8|136|21|4,86|84,56 %|115|0",
+     "Extraliga|9|171|29|5,45|83,04 %|142|0",
      "Iné ligy|130|1272|257|3,56|79,80 %|1015|35"
     ],
     [
+     [
+      "vs. Oxdog Snipers Bratislava",
+      "28.11",
+      "7:8",
+      "77,14 %"
+     ],
      [
       "@ FaBK ATU Košice",
       "07.11",
@@ -1181,18 +1187,24 @@
    [
     "BAGÍN, Jonáš",
     [
-     "10",
+     "11",
+     "4",
      "3",
-     "3",
-     "6",
+     "7",
      "4"
     ],
     [
-     "Extraliga|57|16|19|35|22",
+     "Extraliga|58|17|19|36|22",
      "Iné ligy|151|103|154|257|76",
      "Turnaje|16|7|6|13|8"
     ],
     [
+     [
+      "vs. Oxdog Snipers Bratislava",
+      "28.11",
+      "7:8",
+      "1+0"
+     ],
      [
       "vs. VŠK FTVŠ UK Hurikán Bratislava",
       "21.11",
@@ -1216,30 +1228,30 @@
       "23.10",
       "6:2",
       "1+0"
-     ],
-     [
-      "@ FBK Nižná",
-      "11.10",
-      "3:8",
-      "0+0"
      ]
     ]
    ],
    [
     "DÁVIDEK, Samuel",
     [
-     "10",
+     "11",
      "1",
-     "3",
      "4",
+     "5",
      "4"
     ],
     [
-     "Extraliga|125|60|76|136|30",
+     "Extraliga|126|60|77|137|30",
      "Iné ligy|56|93|91|184|6",
      "Turnaje|8|10|13|23|0"
     ],
     [
+     [
+      "vs. Oxdog Snipers Bratislava",
+      "28.11",
+      "7:8",
+      "0+1"
+     ],
      [
       "vs. VŠK FTVŠ UK Hurikán Bratislava",
       "21.11",
@@ -1262,12 +1274,6 @@
       "@ 1. FBC Trenčín",
       "23.10",
       "6:2",
-      "0+0"
-     ],
-     [
-      "@ FBK Nižná",
-      "11.10",
-      "3:8",
       "0+0"
      ]
     ]
@@ -1369,18 +1375,24 @@
    [
     "DARANSKÝ, Michal",
     [
-     "10",
-     "9",
-     "2",
      "11",
+     "10",
+     "3",
+     "13",
      "2"
     ],
     [
-     "Extraliga|11|9|2|11|2",
+     "Extraliga|12|10|3|13|2",
      "Iné ligy|205|185|117|302|4",
      "Turnaje|51|30|11|41|4"
     ],
     [
+     [
+      "vs. Oxdog Snipers Bratislava",
+      "28.11",
+      "7:8",
+      "1+1"
+     ],
      [
       "vs. VŠK FTVŠ UK Hurikán Bratislava",
       "21.11",
@@ -1404,30 +1416,30 @@
       "23.10",
       "6:2",
       "1+0"
-     ],
-     [
-      "@ FBK Nižná",
-      "11.10",
-      "3:8",
-      "2+0"
      ]
     ]
    ],
    [
     "FUSI, Michal",
     [
-     "7",
+     "8",
      "0",
      "0",
      "0",
      "0"
     ],
     [
-     "Extraliga|7|0|0|0|0",
+     "Extraliga|8|0|0|0|0",
      "Iné ligy|207|49|83|132|8",
      "Turnaje|51|13|10|23|2"
     ],
     [
+     [
+      "vs. Oxdog Snipers Bratislava",
+      "28.11",
+      "7:8",
+      "0+0"
+     ],
      [
       "vs. VŠK FTVŠ UK Hurikán Bratislava",
       "21.11",
@@ -1450,12 +1462,6 @@
       "@ 1. FBC Trenčín",
       "23.10",
       "6:2",
-      "0+0"
-     ],
-     [
-      "vs. Tsunami Záhorská Bystrica",
-      "03.10",
-      "5:4",
       "0+0"
      ]
     ]
@@ -1510,18 +1516,24 @@
    [
     "KRÁLOVIČ, Gabriel",
     [
-     "9",
+     "10",
      "3",
      "3",
      "6",
      "0"
     ],
     [
-     "Extraliga|75|27|18|45|32",
+     "Extraliga|76|27|18|45|32",
      "Iné ligy|59|38|51|89|53",
      "Turnaje|13|6|5|10|4"
     ],
     [
+     [
+      "vs. Oxdog Snipers Bratislava",
+      "28.11",
+      "7:8",
+      "0+0"
+     ],
      [
       "vs. VŠK FTVŠ UK Hurikán Bratislava",
       "21.11",
@@ -1545,30 +1557,30 @@
       "11.10",
       "3:8",
       "1+1"
-     ],
-     [
-      "@ FBC Grasshoppers AC UNIZA Žilina",
-      "09.10",
-      "5:3",
-      "0+0"
      ]
     ]
    ],
    [
     "KRECHÁČ, Adam",
     [
-     "9",
+     "10",
      "4",
      "4",
      "8",
      "2"
     ],
     [
-     "Extraliga|62|12|16|28|6",
+     "Extraliga|63|12|16|28|6",
      "Iné ligy|134|97|107|204|8",
      "Turnaje|28|10|12|22|4"
     ],
     [
+     [
+      "vs. Oxdog Snipers Bratislava",
+      "28.11",
+      "7:8",
+      "0+0"
+     ],
      [
       "vs. VŠK FTVŠ UK Hurikán Bratislava",
       "21.11",
@@ -1592,30 +1604,30 @@
       "11.10",
       "3:8",
       "0+1"
-     ],
-     [
-      "@ FBC Grasshoppers AC UNIZA Žilina",
-      "09.10",
-      "5:3",
-      "0+0"
      ]
     ]
    ],
    [
     "MALÍK, Matúš",
     [
-     "10",
+     "11",
      "4",
      "10",
      "14",
      "18"
     ],
     [
-     "Extraliga|88|36|41|77|36",
+     "Extraliga|89|36|41|77|36",
      "Iné ligy|141|128|137|265|26",
      "Turnaje|19|9|16|25|2"
     ],
     [
+     [
+      "vs. Oxdog Snipers Bratislava",
+      "28.11",
+      "7:8",
+      "0+0"
+     ],
      [
       "vs. VŠK FTVŠ UK Hurikán Bratislava",
       "21.11",
@@ -1639,30 +1651,30 @@
       "23.10",
       "6:2",
       "0+1"
-     ],
-     [
-      "@ FBK Nižná",
-      "11.10",
-      "3:8",
-      "2+2"
      ]
     ]
    ],
    [
     "ONDRÁŠIK, Šimon",
     [
+     "11",
      "10",
-     "9",
      "5",
-     "14",
+     "15",
      "2"
     ],
     [
-     "Extraliga|36|14|7|21|4",
+     "Extraliga|37|15|7|22|4",
      "Iné ligy|181|225|127|352|94",
      "Turnaje|13|10|8|18|4"
     ],
     [
+     [
+      "vs. Oxdog Snipers Bratislava",
+      "28.11",
+      "7:8",
+      "1+0"
+     ],
      [
       "vs. VŠK FTVŠ UK Hurikán Bratislava",
       "21.11",
@@ -1686,30 +1698,30 @@
       "23.10",
       "6:2",
       "0+0"
-     ],
-     [
-      "@ FBK Nižná",
-      "11.10",
-      "3:8",
-      "1+0"
      ]
     ]
    ],
    [
     "ORAVEC, Šimon",
     [
-     "9",
+     "10",
+     "4",
      "3",
-     "2",
-     "5",
+     "7",
      "4"
     ],
     [
-     "Extraliga|21|10|8|18|8",
+     "Extraliga|22|11|9|20|8",
      "Iné ligy|181|249|106|356|68",
      "Turnaje|33|37|15|52|8"
     ],
     [
+     [
+      "vs. Oxdog Snipers Bratislava",
+      "28.11",
+      "7:8",
+      "1+1"
+     ],
      [
       "vs. VŠK FTVŠ UK Hurikán Bratislava",
       "21.11",
@@ -1733,30 +1745,30 @@
       "11.10",
       "3:8",
       "0+0"
-     ],
-     [
-      "@ FBC Grasshoppers AC UNIZA Žilina",
-      "09.10",
-      "5:3",
-      "1+0"
      ]
     ]
    ],
    [
     "VOJTEK, Erik",
     [
-     "10",
-     "7",
+     "11",
+     "9",
      "5",
-     "12",
-     "2"
+     "14",
+     "6"
     ],
     [
-     "Extraliga|50|22|21|43|22",
+     "Extraliga|51|24|21|45|26",
      "Iné ligy|124|83|61|144|76",
      "Turnaje|14|10|15|25|0"
     ],
     [
+     [
+      "vs. Oxdog Snipers Bratislava",
+      "28.11",
+      "7:8",
+      "2+0"
+     ],
      [
       "vs. VŠK FTVŠ UK Hurikán Bratislava",
       "21.11",
@@ -1780,30 +1792,30 @@
       "23.10",
       "6:2",
       "0+0"
-     ],
-     [
-      "@ FBK Nižná",
-      "11.10",
-      "3:8",
-      "0+2"
      ]
     ]
    ],
    [
     "PASQUALON, Nicolas",
     [
-     "6",
+     "7",
      "0",
      "1",
      "1",
      "0"
     ],
     [
-     "Extraliga|6|0|1|1|0",
+     "Extraliga|7|0|1|1|0",
      "Iné ligy|157|164|146|310|18",
      "Turnaje|21|7|15|22|4"
     ],
     [
+     [
+      "vs. Oxdog Snipers Bratislava",
+      "28.11",
+      "7:8",
+      "0+0"
+     ],
      [
       "vs. VŠK FTVŠ UK Hurikán Bratislava",
       "21.11",
@@ -1827,30 +1839,30 @@
       "09.10",
       "5:3",
       "0+0"
-     ],
-     [
-      "vs. Tsunami Záhorská Bystrica",
-      "03.10",
-      "5:4",
-      "0+0"
      ]
     ]
    ],
    [
     "BEDNÁR, Peter",
     [
-     "8",
+     "9",
      "3",
-     "1",
-     "4",
+     "3",
+     "6",
      "6"
     ],
     [
-     "Extraliga|79|23|29|52|30",
+     "Extraliga|80|23|31|54|30",
      "Iné ligy|79|49|98|147|71",
      "Turnaje|9|2|5|7|0"
     ],
     [
+     [
+      "vs. Oxdog Snipers Bratislava",
+      "28.11",
+      "7:8",
+      "0+2"
+     ],
      [
       "vs. VŠK FTVŠ UK Hurikán Bratislava",
       "21.11",
@@ -1874,12 +1886,6 @@
       "23.10",
       "6:2",
       "0+0"
-     ],
-     [
-      "vs. Tsunami Záhorská Bystrica",
-      "03.10",
-      "5:4",
-      "1+0"
      ]
     ]
    ],
@@ -1898,7 +1904,7 @@
      "1"
     ],
     [
-     "Extraliga|58|691|189|6,65|72,65 %|502|3",
+     "Extraliga|59|691|189|6,65|72,65 %|502|3",
      "Iné ligy|97|496|122|2,82|75,40 %|374|29",
      "Turnaje|21|104|18|1,63|82,69 %|86|6"
     ],
@@ -2153,18 +2159,24 @@
    [
     "ORIEŠEK, Marek",
     [
+     "3",
+     "1",
+     "1",
      "2",
-     "1",
-     "0",
-     "1",
      "0"
     ],
     [
-     "Extraliga|95|59|30|89|26",
+     "Extraliga|96|59|31|90|26",
      "Iné ligy|80|116|69|186|36",
      "Turnaje|16|22|10|32|8"
     ],
     [
+     [
+      "vs. Oxdog Snipers Bratislava",
+      "28.11",
+      "7:8",
+      "0+1"
+     ],
      [
       "vs. VŠK FTVŠ UK Hurikán Bratislava",
       "21.11",
@@ -2211,18 +2223,24 @@
    [
     "KLČO, Oliver",
     [
-     "3",
+     "4",
+     "1",
      "0",
-     "0",
-     "0",
+     "1",
      "0"
     ],
     [
-     "Extraliga|3|0|0|0|0",
+     "Extraliga|4|1|0|1|0",
      "Iné ligy|161|106|120|226|8",
      "Turnaje|43|12|5|17|0"
     ],
     [
+     [
+      "vs. Oxdog Snipers Bratislava",
+      "28.11",
+      "7:8",
+      "1+0"
+     ],
      [
       "vs. VŠK FTVŠ UK Hurikán Bratislava",
       "21.11",
@@ -2263,6 +2281,29 @@
       "31.10",
       "8:4",
       "1+0"
+     ]
+    ]
+   ],
+   [
+    "ZVERBÍK, Matej",
+    [
+     "1",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    [
+     "Extraliga|1|0|0|0|0",
+     "Iné ligy|136|84|51|135|16",
+     "Turnaje|33|9|2|11|0"
+    ],
+    [
+     [
+      "vs. Oxdog Snipers Bratislava",
+      "28.11",
+      "7:8",
+      "0+0"
      ]
     ]
    ]
@@ -2592,7 +2633,7 @@
      "2"
     ],
     [
-     "Extraliga|3|0|0|0|0",
+     "Extraliga|4|1|0|1|0",
      "Iné ligy|161|106|120|226|8",
      "Turnaje|43|12|5|17|0"
     ],
@@ -2778,6 +2819,7 @@
      "0"
     ],
     [
+     "Extraliga|1|0|0|0|0",
      "Iné ligy|136|84|51|135|16",
      "Turnaje|33|9|2|11|0"
     ],
@@ -3076,7 +3118,7 @@
      "0"
     ],
     [
-     "Extraliga|11|9|2|11|2",
+     "Extraliga|12|10|3|13|2",
      "Iné ligy|205|185|117|302|4",
      "Turnaje|51|30|11|41|4"
     ],
@@ -3123,7 +3165,7 @@
      "0"
     ],
     [
-     "Extraliga|7|0|0|0|0",
+     "Extraliga|8|0|0|0|0",
      "Iné ligy|207|49|83|132|8",
      "Turnaje|51|13|10|23|2"
     ],
@@ -3192,7 +3234,7 @@
      "0"
     ],
     [
-     "Extraliga|6|0|1|1|0",
+     "Extraliga|7|0|1|1|0",
      "Iné ligy|157|164|146|310|18",
      "Turnaje|21|7|15|22|4"
     ],
@@ -5037,146 +5079,6 @@
   ]
  },
  "matches": {
-  "1241/137206": {
-   "v": 2,
-   "ev": [
-    {
-     "t": "00:27",
-     "s": 0,
-     "q": "1. tretina",
-     "k": "g",
-     "sc": "1:0",
-     "p": "Samuel Zajac",
-     "a": "Samuel Jančo"
-    },
-    {
-     "t": "09:38",
-     "s": 0,
-     "q": "1. tretina",
-     "k": "g",
-     "sc": "2:0",
-     "p": "Tomáš Brída"
-    },
-    {
-     "t": "27:38",
-     "s": 1,
-     "q": "2. tretina",
-     "k": "g",
-     "sc": "2:1",
-     "p": "Šimon Ondrášik",
-     "a": "Matúš Malík"
-    },
-    {
-     "t": "31:14",
-     "s": 1,
-     "q": "2. tretina",
-     "k": "p",
-     "m": "2",
-     "p": "Matúš Malík",
-     "r": "Priestupky florbalkou"
-    },
-    {
-     "t": "38:24",
-     "s": 1,
-     "q": "2. tretina",
-     "k": "g",
-     "sc": "2:2",
-     "p": "Šimon Oravec",
-     "a": "Šimon Ondrášik"
-    },
-    {
-     "t": "38:36",
-     "s": 0,
-     "q": "2. tretina",
-     "k": "g",
-     "sc": "3:2",
-     "p": "Michal Miške",
-     "a": "Andrej Dudjak"
-    },
-    {
-     "t": "49:17",
-     "s": 0,
-     "q": "3. tretina",
-     "k": "p",
-     "m": "2",
-     "p": "Michal Chládecký",
-     "r": "Hrubosť"
-    },
-    {
-     "t": "54:08",
-     "s": 0,
-     "q": "3. tretina",
-     "k": "g",
-     "sc": "4:2",
-     "p": "Michal Jančo",
-     "a": "Jakub Matejička"
-    },
-    {
-     "t": "56:54",
-     "s": 0,
-     "q": "3. tretina",
-     "k": "p",
-     "m": "2",
-     "p": "Jakub Habrún",
-     "r": "Priestupky florbalkou"
-    },
-    {
-     "t": "58:27",
-     "s": 1,
-     "q": "3. tretina",
-     "k": "g",
-     "sc": "4:3",
-     "x": "PH1",
-     "p": "Jonáš Bagín",
-     "a": "Timotej Kollár"
-    },
-    {
-     "t": "59:25",
-     "s": 0,
-     "q": "3. tretina",
-     "k": "g",
-     "sc": "5:3",
-     "p": "Samuel Jančo"
-    },
-    {
-     "t": "59:49",
-     "s": 1,
-     "q": "3. tretina",
-     "k": "p",
-     "m": "2",
-     "p": "Patrik Zverbik",
-     "r": "Zdržovanie hry"
-    }
-   ],
-   "st": {
-    "g": [
-     "5",
-     "3"
-    ],
-    "sh": [
-     "37",
-     "24"
-    ],
-    "sv": [
-     "21",
-     "33"
-    ],
-    "pp": [
-     "0/0",
-     "1/0"
-    ],
-    "pk": [
-     "-1/0",
-     "0/0"
-    ]
-   },
-   "per": "(2:0, 1:2, 2:1)",
-   "sp": 195,
-   "ref": [
-    "Ján Kubaščík",
-    "Kamil Sojka"
-   ]
-  },
   "1241/137211": {
    "v": 2,
    "ev": [
@@ -5962,6 +5864,217 @@
    "ref": [
     "Mathias Machotka",
     "Ondrej Bihal"
+   ]
+  },
+  "1241/137243": {
+   "v": 2,
+   "ev": [
+    {
+     "t": "03:07",
+     "s": 0,
+     "q": "1. tretina",
+     "k": "g",
+     "sc": "1:0",
+     "p": "Oliver Klčo",
+     "a": "Samuel Dávidek"
+    },
+    {
+     "t": "06:50",
+     "s": 0,
+     "q": "1. tretina",
+     "k": "g",
+     "sc": "2:0",
+     "p": "Jonáš Bagín",
+     "a": "Marek Oriešek"
+    },
+    {
+     "t": "22:17",
+     "s": 1,
+     "q": "2. tretina",
+     "k": "g",
+     "sc": "2:1",
+     "p": "Michal Šifra",
+     "a": "Matej Sedliak"
+    },
+    {
+     "t": "24:34",
+     "s": 0,
+     "q": "2. tretina",
+     "k": "g",
+     "sc": "3:1",
+     "p": "Erik Vojtek",
+     "a": "Michal Daranský"
+    },
+    {
+     "t": "27:21",
+     "s": 1,
+     "q": "2. tretina",
+     "k": "g",
+     "sc": "3:2",
+     "p": "Vladyslav Bachurin",
+     "a": "Maroš Sokirka"
+    },
+    {
+     "t": "28:08",
+     "s": 1,
+     "q": "2. tretina",
+     "k": "g",
+     "sc": "3:3",
+     "p": "Matej Marioth",
+     "a": "Samuel Nyitray"
+    },
+    {
+     "t": "32:09",
+     "s": 1,
+     "q": "2. tretina",
+     "k": "g",
+     "sc": "3:4",
+     "p": "Matej Marioth",
+     "a": "Bohdan Ponomarenko"
+    },
+    {
+     "t": "35:47",
+     "s": 1,
+     "q": "2. tretina",
+     "k": "g",
+     "sc": "3:5",
+     "p": "Michal Šifra",
+     "a": "Marek Pacek"
+    },
+    {
+     "t": "38:07",
+     "s": 1,
+     "q": "2. tretina",
+     "k": "g",
+     "sc": "3:6",
+     "p": "Matej Marioth",
+     "a": "Bohdan Ponomarenko"
+    },
+    {
+     "t": "39:46",
+     "s": 1,
+     "q": "2. tretina",
+     "k": "p",
+     "m": "2",
+     "p": "Marek Pacek",
+     "r": "Priestupky florbalkou"
+    },
+    {
+     "t": "43:37",
+     "s": 1,
+     "q": "3. tretina",
+     "k": "g",
+     "sc": "3:7",
+     "p": "Matej Marioth",
+     "a": "Bohdan Ponomarenko"
+    },
+    {
+     "t": "45:15",
+     "s": 1,
+     "q": "3. tretina",
+     "k": "g",
+     "sc": "3:8",
+     "p": "Alex Pápay",
+     "a": "Marek Pacek"
+    },
+    {
+     "t": "47:11",
+     "s": 0,
+     "q": "3. tretina",
+     "k": "g",
+     "sc": "4:8",
+     "p": "Šimon Ondrášik",
+     "a": "Šimon Oravec"
+    },
+    {
+     "t": "52:55",
+     "s": 1,
+     "q": "3. tretina",
+     "k": "p",
+     "m": "2",
+     "p": "Andrej Nyitray",
+     "r": "Opakované priestupky"
+    },
+    {
+     "t": "54:08",
+     "s": 0,
+     "q": "3. tretina",
+     "k": "g",
+     "sc": "5:8",
+     "p": "Erik Vojtek",
+     "a": "Peter Bednár"
+    },
+    {
+     "t": "56:39",
+     "s": 0,
+     "q": "3. tretina",
+     "k": "g",
+     "sc": "6:8",
+     "p": "Michal Daranský",
+     "a": "Peter Bednár"
+    },
+    {
+     "t": "57:25",
+     "s": 0,
+     "q": "3. tretina",
+     "k": "g",
+     "sc": "7:8",
+     "p": "Šimon Oravec"
+    },
+    {
+     "t": "59:59",
+     "s": 0,
+     "q": "3. tretina",
+     "k": "p",
+     "m": "4",
+     "p": "Erik Vojtek",
+     "r": "Hrubosť 2'+2'"
+    },
+    {
+     "t": "59:59",
+     "s": 1,
+     "q": "3. tretina",
+     "k": "p",
+     "m": "2",
+     "p": "Bohdan Ponomarenko",
+     "r": "Hrubosť"
+    },
+    {
+     "t": "59:59",
+     "s": 1,
+     "q": "3. tretina",
+     "k": "p",
+     "m": "2",
+     "p": "Bohdan Ponomarenko",
+     "r": "Hrubosť"
+    }
+   ],
+   "st": {
+    "g": [
+     "7",
+     "8"
+    ],
+    "sh": [
+     "26",
+     "35"
+    ],
+    "sv": [
+     "27",
+     "19"
+    ],
+    "pp": [
+     "0/3",
+     "0/0"
+    ],
+    "pk": [
+     "0/0",
+     "3/3"
+    ]
+   },
+   "per": "(2:0, 1:6, 4:2)",
+   "ref": [
+    "Roman Sklenica",
+    "Tomáš Beňo"
    ]
   },
   "1244/137928": {
