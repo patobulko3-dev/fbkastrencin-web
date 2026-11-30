@@ -1,6 +1,20 @@
 {
   "slides": [
     {
+      "img": "img/g/j-143.jpg",
+      "img_pos": "50% 40%",
+      "kicker": "Juniori · Extraliga juniorov",
+      "title": "Jakub Reis",
+      "title_em": "má 17 rokov",
+      "text": "Útočník juniorov Jakub Reis dnes oslavuje 17. narodeniny. V tejto sezóne odohral všetkých deväť zápasov extraligy juniorov. Všetko najlepšie, Jakub!",
+      "tab_title": "Jakub Reis",
+      "tab_text": "17. narodeniny",
+      "btn1_text": "Súpiska",
+      "btn1_link": "#supisky",
+      "btn2_text": "Výsledky",
+      "btn2_link": "#vysledky"
+    },
+    {
       "img": "img/gm/sab-10.jpg",
       "img_pos": "40% 35%",
       "kicker": "Muži · Extraliga",
