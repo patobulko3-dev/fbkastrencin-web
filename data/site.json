@@ -1,6 +1,20 @@
 {
   "slides": [
     {
+      "img": "img/g/d-43.jpg",
+      "img_pos": "65% 30%",
+      "kicker": "Dorast · Liga dorastencov Západ",
+      "title": "Derby",
+      "title_em": "prvý proti druhému",
+      "text": "Dorastenci privítajú v sobotu 12. 12. o 14:00 v ARENE OSTROV akadémiu 1. FBC Trenčín. Vedú tabuľku s 18 bodmi, súper je druhý s 13. Prvé derby vyhrali v hale súpera 10:3.",
+      "tab_title": "Dorast",
+      "tab_text": "So 12. 12. o 14:00",
+      "btn1_text": "Program",
+      "btn1_link": "#vysledky",
+      "btn2_text": "Súpiska",
+      "btn2_link": "#supisky"
+    },
+    {
       "img": "img/g/j-143.jpg",
       "img_pos": "50% 40%",
       "kicker": "Juniori · Extraliga juniorov",
@@ -80,20 +94,6 @@
       "tab_title": "Muži",
       "tab_text": "3 × 9 gólov",
       "btn1_text": "Štatistiky",
-      "btn1_link": "#vysledky",
-      "btn2_text": "Súpiska",
-      "btn2_link": "#supisky"
-    },
-    {
-      "img": "img/c/starsi-ziaci.jpg",
-      "img_pos": "50% 35%",
-      "kicker": "Starší žiaci · Liga starších žiakov Západ",
-      "title": "Jakub Peřina",
-      "title_em": "šesť gólov",
-      "text": "Starší žiaci zdolali Topoľčany 15:5. Jakub Peřina strelil šesť gólov a Marek Martiška pridal hetrik. Po prehre 5:7 s lídrom Orli sú v tabuľke druhí so 16 bodmi.",
-      "tab_title": "Starší žiaci",
-      "tab_text": "Výhra 15:5",
-      "btn1_text": "Výsledky",
       "btn1_link": "#vysledky",
       "btn2_text": "Súpiska",
       "btn2_link": "#supisky"
