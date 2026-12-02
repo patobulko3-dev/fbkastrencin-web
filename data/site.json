@@ -1,6 +1,20 @@
 {
   "slides": [
     {
+      "img": "img/tf/starsi-ziaci.jpg",
+      "img_pos": "68% 45%",
+      "kicker": "Starší žiaci · Liga starších žiakov Západ",
+      "title": "Jakub Peřina",
+      "title_em": "14 gólov v lige",
+      "text": "Útočník starších žiakov Jakub Peřina strelil v ôsmich zápasoch ligy 14 gólov a s 20 bodmi vedie naše bodovanie. Tím je v tabuľke druhý a ďalej hrá v nedeľu 6. 12. v Topoľčanoch.",
+      "tab_title": "Jakub Peřina",
+      "tab_text": "14 gólov, 20 bodov",
+      "btn1_text": "Štatistiky",
+      "btn1_link": "#vysledky",
+      "btn2_text": "Súpiska",
+      "btn2_link": "#supisky"
+    },
+    {
       "img": "img/g/d-43.jpg",
       "img_pos": "65% 30%",
       "kicker": "Dorast · Liga dorastencov Západ",
@@ -79,20 +93,6 @@
       "text": "Samuel Bielik strelil za šesť zápasov ligy dorastencov 15 gólov a s 19 bodmi vedie naše bodovanie. V extralige juniorov pridal ďalších 6 gólov a 6 asistencií.",
       "tab_title": "Samuel Bielik",
       "tab_text": "15 gólov, 19 bodov",
-      "btn1_text": "Štatistiky",
-      "btn1_link": "#vysledky",
-      "btn2_text": "Súpiska",
-      "btn2_link": "#supisky"
-    },
-    {
-      "img": "img/gm/ts-066.jpg",
-      "img_pos": "60% 30%",
-      "kicker": "Muži · Extraliga · Štatistiky",
-      "title": "Tri deviatky",
-      "title_em": "v extralige",
-      "text": "Po desiatich kolách extraligy majú Timotej Kollár, Šimon Ondrášik aj obranca Michal Daranský zhodne po deväť gólov. Kollár a Ondrášik vedú naše bodovanie so 14 bodmi spolu s Matúšom Malíkom.",
-      "tab_title": "Muži",
-      "tab_text": "3 × 9 gólov",
       "btn1_text": "Štatistiky",
       "btn1_link": "#vysledky",
       "btn2_text": "Súpiska",
