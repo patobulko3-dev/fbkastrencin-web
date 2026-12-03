@@ -1,5 +1,5 @@
 // Jadro sťahovania – nezávislé od prostredia (Node aj prehliadač).
-import { parseResults, parseStandings, parseLineup, parsePlayer, parseMatch, parseGoalies, DAYS } from './szfb-parse.mjs';
+import { parseResults, parseStandings, parseLineup, parsePlayer, parseMatch, parseGoalies, parseMatchGoalies, DAYS } from './szfb-parse.mjs';
 
 export async function scrapeAll(cfg, get, old) {
   const venueName = (v) => (/M-?Šport|Ostrov/i.test(v) ? 'ARENA OSTROV' : v);
@@ -62,6 +62,7 @@ export async function scrapeAll(cfg, get, old) {
       }
       c.played.sort((a, b) => a[6].localeCompare(b[6]));
       c.next.sort((a, b) => (a[6] + a[2].padStart(5, '0')).localeCompare(b[6] + b[2].padStart(5, '0')));
+      const allPlayed = c.played.slice();
       c.played = c.played.slice(-6);
       if (!cat.noEvents) c.played.forEach((p) => { if (p[7]) detailJobs.push([p[7], p[6]]); });
       c.next = c.next.slice(0, 4);
@@ -86,6 +87,31 @@ export async function scrapeAll(cfg, get, old) {
             }
           }
           if (!Object.keys(gk).length) throw new Error('súťaž nevedie štatistiky brankárov – ponechávam údaje z profilov');
+          // brankár, ktorý v zápasoch chytal, ale v zápise nemá strely, v oficiálnej tabuľke chýba –
+          // dopočítame ho zo štatistík jednotlivých zápasov (odohraté minúty; góly len ak chytal celý zápas)
+          const isGk = (r) => Array.isArray(r[1]) && r[1].length === 4 && /%/.test(r[1][3]);
+          const missing = rows.filter((r) => isGk(r) && !gk[r[0]]).map((r) => r[0]);
+          if (missing.length) {
+            for (const p of allPlayed) {
+              if (!p[7]) continue;
+              const [comp, id] = p[7].split('/');
+              let mg;
+              try { mg = parseMatchGoalies(await get(`/sk/stats/matches/${comp}/x/match/${id}/stats`)); } catch (e) { continue; }
+              const mine = Object.entries(mg).filter(([nm]) => rows.some((r) => r[0] === nm));
+              const total = mine.reduce((s, [, v]) => s + v.min, 0);
+              for (const nm of missing) {
+                const v = mg[nm];
+                if (!v || !v.min) continue;
+                const a = gk[nm] || (gk[nm] = { gp: 0, w: 0, l: 0, sa: 0, ga: 0, sv: 0, min: 0, so: 0, est: 1 });
+                a.gp++; a.min += v.min; a.sa += v.sa; a.sv += v.sv;
+                const full = v.min === total;
+                const [hs, as] = String(p[2]).split(' ')[0].split(':').map((x) => parseInt(x, 10) || 0);
+                const my = p[5] ? hs : as, th = p[5] ? as : hs;
+                if (full) { a.ga += Math.max(v.ga, th); if (th === 0) a.so++; if (my > th) a.w++; else if (my < th) a.l++; }
+                else { a.ga += v.ga; a.part = (a.part || 0) + 1; }
+              }
+            }
+          }
           const fmt = (x, d) => x.toFixed(d).replace('.', ',');
           rows.forEach((r) => {
             if (!Array.isArray(r[1]) || r[1].length !== 4 || !/%/.test(r[1][3])) return; // len brankári

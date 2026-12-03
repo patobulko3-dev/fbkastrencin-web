@@ -127,6 +127,25 @@ export function parseGoalies(doc) {
   return out;
 }
 
+/** Štatistiky brankárov z jedného zápasu (stránka Štatistiky) – { meno: { sa, ga, sv, min } } */
+export function parseMatchGoalies(doc) {
+  const out = {};
+  doc.querySelectorAll('table').forEach((t) => {
+    const h = [...t.querySelectorAll('thead th')].map(T);
+    if (!h.includes('SVS_PCT') || !h.includes('MIN') || h.includes('GP')) return;
+    const i = (n) => h.indexOf(n);
+    t.querySelectorAll('tbody tr').forEach((tr) => {
+      const c = [...tr.children].map(T);
+      const name = c[i('Meno')];
+      if (!name) return;
+      const n = (k) => parseInt(c[i(k)], 10) || 0;
+      const [mm, ss] = (c[i('MIN')] || '0:00').split(':').map((x) => parseInt(x, 10) || 0);
+      out[name] = { sa: n('SOGA'), ga: n('GA'), sv: n('SVS'), min: mm * 60 + ss };
+    });
+  });
+  return out;
+}
+
 /** "TIMKO Samuel (2)" / "MASÁR, Šimon" → "Samuel Timko" */
 export function niceName(s) {
   const raw = String(s || '').replace(/\(\d+\)/g, '').replace(/,/g, ' ').replace(/\s+/g, ' ').trim();
