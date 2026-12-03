@@ -1,6 +1,20 @@
 {
   "slides": [
     {
+      "img": "img/gm/ts-011.jpg",
+      "img_pos": "60% 35%",
+      "kicker": "Muži · Extraliga",
+      "title": "Michal Daranský",
+      "title_em": "10 gólov z obrany",
+      "text": "Sedemnásťročný obranca Michal Daranský strelil v jedenástich zápasoch extraligy 10 gólov a spolu so Šimonom Ondrášikom je najlepším strelcom mužov. Ďalej hrajú doma 19. 12. s Detvou.",
+      "tab_title": "Michal Daranský",
+      "tab_text": "10 gólov, 13 bodov",
+      "btn1_text": "Štatistiky",
+      "btn1_link": "#vysledky",
+      "btn2_text": "Súpiska",
+      "btn2_link": "#supisky"
+    },
+    {
       "img": "img/tf/starsi-ziaci.jpg",
       "img_pos": "68% 45%",
       "kicker": "Starší žiaci · Liga starších žiakov Západ",
@@ -80,20 +94,6 @@
       "tab_title": "Dorast",
       "tab_text": "6 výhier, 18 bodov",
       "btn1_text": "Tabuľka",
-      "btn1_link": "#vysledky",
-      "btn2_text": "Súpiska",
-      "btn2_link": "#supisky"
-    },
-    {
-      "img": "img/g/d-03.jpg",
-      "img_pos": "50% 35%",
-      "kicker": "Dorast · Liga dorastencov Západ",
-      "title": "Samuel Bielik",
-      "title_em": "15 gólov v dorasti",
-      "text": "Samuel Bielik strelil za šesť zápasov ligy dorastencov 15 gólov a s 19 bodmi vedie naše bodovanie. V extralige juniorov pridal ďalších 6 gólov a 6 asistencií.",
-      "tab_title": "Samuel Bielik",
-      "tab_text": "15 gólov, 19 bodov",
-      "btn1_text": "Štatistiky",
       "btn1_link": "#vysledky",
       "btn2_text": "Súpiska",
       "btn2_link": "#supisky"
