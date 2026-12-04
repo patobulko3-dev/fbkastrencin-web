@@ -1,6 +1,20 @@
 {
   "slides": [
     {
+      "img": "img/gm/sab-5.jpg",
+      "img_pos": "50% 35%",
+      "kicker": "Muži a juniori · Extraliga",
+      "title": "Sobota",
+      "title_em": "na Ostrove",
+      "text": "V sobotu 19. 12. hrajú v ARENE OSTROV juniori o 15:00 s Prešovom a muži o 18:00 s Detvou. Juniori v nedeľu 20. 12. o 16:00 privítajú aj Košice. Príďte nás podporiť!",
+      "tab_title": "Muži a juniori",
+      "tab_text": "So 19. 12. od 15:00",
+      "btn1_text": "Program",
+      "btn1_link": "#vysledky",
+      "btn2_text": "Súpiska",
+      "btn2_link": "#supisky"
+    },
+    {
       "img": "img/gm/sab-51.jpg",
       "img_pos": "50% 40%",
       "kicker": "Muži · Extraliga",
@@ -80,20 +94,6 @@
       "tab_title": "Juniori",
       "tab_text": "Výhra 7:6 pp",
       "btn1_text": "Výsledky",
-      "btn1_link": "#vysledky",
-      "btn2_text": "Súpiska",
-      "btn2_link": "#supisky"
-    },
-    {
-      "img": "img/g/d-75.jpg",
-      "img_pos": "50% 30%",
-      "kicker": "Dorast · Liga dorastencov Západ",
-      "title": "Dorast",
-      "title_em": "šesť z šiestich",
-      "text": "Dorastenci vyhrali všetkých šesť zápasov ligy dorastencov Západ so skóre 73:26. Tabuľku vedú s 18 bodmi o osem bodov pred akadémiou 1. FBC Trenčín. Ďalej hrajú 5. 12. v Dubnici.",
-      "tab_title": "Dorast",
-      "tab_text": "6 výhier, 18 bodov",
-      "btn1_text": "Tabuľka",
       "btn1_link": "#vysledky",
       "btn2_text": "Súpiska",
       "btn2_link": "#supisky"
