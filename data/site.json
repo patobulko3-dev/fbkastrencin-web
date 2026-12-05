@@ -1,6 +1,20 @@
 {
   "slides": [
     {
+      "img": "img/g/d-03.jpg",
+      "img_pos": "50% 40%",
+      "kicker": "Dorast · Liga dorastencov Západ",
+      "title": "Samuel Bielik",
+      "title_em": "15 gólov v doraste",
+      "text": "Útočník Samuel Bielik strelil v šiestich zápasoch ligy dorastencov 15 gólov a s 19 bodmi vedie naše bodovanie. Aj v extralige juniorov je s 15 bodmi naším najlepším. Dorast hrá v sobotu 5. 12. o 18:00 s Dubnicou.",
+      "tab_title": "Samuel Bielik",
+      "tab_text": "15 gólov, 19 bodov",
+      "btn1_text": "Štatistiky",
+      "btn1_link": "#vysledky",
+      "btn2_text": "Súpiska",
+      "btn2_link": "#supisky"
+    },
+    {
       "img": "img/gm/sab-5.jpg",
       "img_pos": "50% 35%",
       "kicker": "Muži a juniori · Extraliga",
@@ -79,20 +93,6 @@
       "text": "Muži prehrávali s lídrom Oxdog Snipers už 3:8, no v tretej tretine strelili za desať minút štyri góly a stiahli skóre na 7:8. Na vyrovnanie už nezostal čas. Ďalší domáci zápas hrajú 19. 12. s Detvou.",
       "tab_title": "Muži",
       "tab_text": "Prehra 7:8",
-      "btn1_text": "Výsledky",
-      "btn1_link": "#vysledky",
-      "btn2_text": "Súpiska",
-      "btn2_link": "#supisky"
-    },
-    {
-      "img": "img/g/j-152.jpg",
-      "img_pos": "57% 35%",
-      "kicker": "Juniori · Extraliga juniorov",
-      "title": "Daniel Beňovič",
-      "title_em": "hetrik v Ružinove",
-      "text": "Juniori zvládli drámu v Ružinove a vyhrali 7:6 po predĺžení. Samuel Bielik vyrovnal osem sekúnd pred koncom a Daniel Beňovič strelil tri góly vrátane víťazného v predĺžení.",
-      "tab_title": "Juniori",
-      "tab_text": "Výhra 7:6 pp",
       "btn1_text": "Výsledky",
       "btn1_link": "#vysledky",
       "btn2_text": "Súpiska",
