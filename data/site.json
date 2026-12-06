@@ -1,15 +1,15 @@
 {
   "slides": [
     {
-      "img": "img/g/d-03.jpg",
-      "img_pos": "50% 40%",
+      "img": "img/g/d-75.jpg",
+      "img_pos": "70% 30%",
       "kicker": "Dorast · Liga dorastencov Západ",
-      "title": "Samuel Bielik",
-      "title_em": "15 gólov v doraste",
-      "text": "Útočník Samuel Bielik strelil v šiestich zápasoch ligy dorastencov 15 gólov a s 19 bodmi vedie naše bodovanie. Aj v extralige juniorov je s 15 bodmi naším najlepším. Dorast hrá v sobotu 5. 12. o 18:00 s Dubnicou.",
-      "tab_title": "Samuel Bielik",
-      "tab_text": "15 gólov, 19 bodov",
-      "btn1_text": "Štatistiky",
+      "title": "Dorast",
+      "title_em": "vyhral 13:1",
+      "text": "Dorastenci zdolali Dubnicu na jej ihrisku 13:1. Samuel Bielik strelil hetrik a pridal asistenciu, Šimon Pješčák mal dva góly a dve asistencie. S 21 bodmi vedú tabuľku. V sobotu 12. 12. hrajú doma derby.",
+      "tab_title": "Dorast",
+      "tab_text": "Výhra 13:1",
+      "btn1_text": "Výsledky",
       "btn1_link": "#vysledky",
       "btn2_text": "Súpiska",
       "btn2_link": "#supisky"
