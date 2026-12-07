@@ -1,6 +1,20 @@
 {
   "slides": [
     {
+      "img": "img/tf/starsi-ziaci.jpg",
+      "img_pos": "50% 40%",
+      "kicker": "Starší žiaci · Liga starších žiakov Západ",
+      "title": "Dve výhry",
+      "title_em": "a tri hetriky",
+      "text": "Starší žiaci zdolali v Topoľčanoch Púchov 9:3 aj akadémiu 1. FBC Trenčín 11:4. Hetriky strelili Jakub Peřina, Samuel Sedláček a Matúš Vyskoč. V tabuľke sú druhí, dva body za lídrom.",
+      "tab_title": "Starší žiaci",
+      "tab_text": "Výhry 9:3 a 11:4",
+      "btn1_text": "Výsledky",
+      "btn1_link": "#vysledky",
+      "btn2_text": "Súpiska",
+      "btn2_link": "#supisky"
+    },
+    {
       "img": "img/g/d-75.jpg",
       "img_pos": "70% 30%",
       "kicker": "Dorast · Liga dorastencov Západ",
@@ -37,20 +51,6 @@
       "text": "Sedemnásťročný obranca Michal Daranský strelil v jedenástich zápasoch extraligy 10 gólov a spolu so Šimonom Ondrášikom je najlepším strelcom mužov. Ďalej hrajú doma 19. 12. s Detvou.",
       "tab_title": "Michal Daranský",
       "tab_text": "10 gólov, 13 bodov",
-      "btn1_text": "Štatistiky",
-      "btn1_link": "#vysledky",
-      "btn2_text": "Súpiska",
-      "btn2_link": "#supisky"
-    },
-    {
-      "img": "img/tf/starsi-ziaci.jpg",
-      "img_pos": "68% 45%",
-      "kicker": "Starší žiaci · Liga starších žiakov Západ",
-      "title": "Jakub Peřina",
-      "title_em": "14 gólov v lige",
-      "text": "Útočník starších žiakov Jakub Peřina strelil v ôsmich zápasoch ligy 14 gólov a s 20 bodmi vedie naše bodovanie. Tím je v tabuľke druhý a ďalej hrá v nedeľu 6. 12. v Topoľčanoch.",
-      "tab_title": "Jakub Peřina",
-      "tab_text": "14 gólov, 20 bodov",
       "btn1_text": "Štatistiky",
       "btn1_link": "#vysledky",
       "btn2_text": "Súpiska",
