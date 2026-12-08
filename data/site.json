@@ -1,6 +1,20 @@
 {
   "slides": [
     {
+      "img": "uploads/clanky/slosar-1.jpg",
+      "img_pos": "60% 30%",
+      "kicker": "Muži · Extraliga",
+      "title": "Denis Šlosár",
+      "title_em": "má 20 rokov",
+      "text": "Brankár mužov Denis Šlosár dnes oslavuje 20. narodeniny. V tejto sezóne odchytal v extralige tri zápasy s úspešnosťou zákrokov 82,95 % a podržal tím aj pri výhre 5:4 nad Tsunami. Všetko najlepšie, Denis!",
+      "tab_title": "Denis Šlosár",
+      "tab_text": "20. narodeniny",
+      "btn1_text": "Rozhovor",
+      "btn1_link": "clanky/denis-slosar-brankar-musi-byt-pokojny-a-verit-sebe-aj-spoluhracom/",
+      "btn2_text": "Súpiska",
+      "btn2_link": "#supisky"
+    },
+    {
       "img": "img/tf/starsi-ziaci.jpg",
       "img_pos": "50% 40%",
       "kicker": "Starší žiaci · Liga starších žiakov Západ",
@@ -83,20 +97,6 @@
       "btn1_link": "#supisky",
       "btn2_text": "Výsledky",
       "btn2_link": "#vysledky"
-    },
-    {
-      "img": "img/gm/sab-10.jpg",
-      "img_pos": "40% 35%",
-      "kicker": "Muži · Extraliga",
-      "title": "Muži",
-      "title_em": "zo 3:8 na 7:8",
-      "text": "Muži prehrávali s lídrom Oxdog Snipers už 3:8, no v tretej tretine strelili za desať minút štyri góly a stiahli skóre na 7:8. Na vyrovnanie už nezostal čas. Ďalší domáci zápas hrajú 19. 12. s Detvou.",
-      "tab_title": "Muži",
-      "tab_text": "Prehra 7:8",
-      "btn1_text": "Výsledky",
-      "btn1_link": "#vysledky",
-      "btn2_text": "Súpiska",
-      "btn2_link": "#supisky"
     },
     {
       "img": "img/h/nabor.jpg",
