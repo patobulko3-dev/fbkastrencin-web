@@ -1,6 +1,20 @@
 {
   "slides": [
     {
+      "img": "img/g/t-114.jpg",
+      "img_pos": "45% 30%",
+      "kicker": "Dorast a juniori · Štatistiky",
+      "title": "Samuel Bielik",
+      "title_em": "25 gólov v sezóne",
+      "text": "Samuel Bielik je najproduktívnejším hráčom dorastu aj juniorov. V lige dorastencov má 18 gólov a 5 asistencií v siedmich zápasoch, v extralige juniorov 7 gólov a 8 asistencií. V sobotu 12. 12. hrá dorast derby.",
+      "tab_title": "Samuel Bielik",
+      "tab_text": "25 gólov, 38 bodov",
+      "btn1_text": "Štatistiky",
+      "btn1_link": "#vysledky",
+      "btn2_text": "Súpiska",
+      "btn2_link": "#supisky"
+    },
+    {
       "img": "uploads/clanky/slosar-1.jpg",
       "img_pos": "60% 30%",
       "kicker": "Muži · Extraliga",
@@ -83,20 +97,6 @@
       "btn1_link": "#vysledky",
       "btn2_text": "Súpiska",
       "btn2_link": "#supisky"
-    },
-    {
-      "img": "img/g/j-143.jpg",
-      "img_pos": "50% 40%",
-      "kicker": "Juniori · Extraliga juniorov",
-      "title": "Jakub Reis",
-      "title_em": "má 17 rokov",
-      "text": "Útočník juniorov Jakub Reis dnes oslavuje 17. narodeniny. V tejto sezóne odohral všetkých deväť zápasov extraligy juniorov. Všetko najlepšie, Jakub!",
-      "tab_title": "Jakub Reis",
-      "tab_text": "17. narodeniny",
-      "btn1_text": "Súpiska",
-      "btn1_link": "#supisky",
-      "btn2_text": "Výsledky",
-      "btn2_link": "#vysledky"
     },
     {
       "img": "img/h/nabor.jpg",
