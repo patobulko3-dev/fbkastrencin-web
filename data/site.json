@@ -1,6 +1,20 @@
 {
   "slides": [
     {
+      "img": "img/tf/mladsi-ziaci.jpg",
+      "img_pos": "50% 55%",
+      "kicker": "Mladší žiaci · Liga mladších žiakov Západ",
+      "title": "Mladší žiaci",
+      "title_em": "v sobotu v Nemšovej",
+      "text": "Mladší žiaci majú po ôsmich zápasoch 16 bodov, rovnako ako vedúca akadémia Tigri, a sú v tabuľke druhí. V sobotu 12. 12. hrajú v Nemšovej o 9:00 s Púchovom a o 11:00 s akadémiou Levi.",
+      "tab_title": "Mladší žiaci",
+      "tab_text": "So 12. 12. od 9:00",
+      "btn1_text": "Program",
+      "btn1_link": "#vysledky",
+      "btn2_text": "Súpiska",
+      "btn2_link": "#supisky"
+    },
+    {
       "img": "img/g/t-114.jpg",
       "img_pos": "45% 30%",
       "kicker": "Dorast a juniori · Štatistiky",
@@ -80,20 +94,6 @@
       "tab_title": "Michal Daranský",
       "tab_text": "10 gólov, 13 bodov",
       "btn1_text": "Štatistiky",
-      "btn1_link": "#vysledky",
-      "btn2_text": "Súpiska",
-      "btn2_link": "#supisky"
-    },
-    {
-      "img": "img/g/d-43.jpg",
-      "img_pos": "65% 30%",
-      "kicker": "Dorast · Liga dorastencov Západ",
-      "title": "Derby",
-      "title_em": "prvý proti druhému",
-      "text": "Dorastenci privítajú v sobotu 12. 12. o 14:00 v ARENE OSTROV akadémiu 1. FBC Trenčín. Vedú tabuľku s 18 bodmi, súper je druhý s 13. Prvé derby vyhrali v hale súpera 10:3.",
-      "tab_title": "Dorast",
-      "tab_text": "So 12. 12. o 14:00",
-      "btn1_text": "Program",
       "btn1_link": "#vysledky",
       "btn2_text": "Súpiska",
       "btn2_link": "#supisky"
