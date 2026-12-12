@@ -1,6 +1,20 @@
 {
   "slides": [
     {
+      "img": "uploads/clanky/ondrasik-3.jpg",
+      "img_pos": "50% 25%",
+      "kicker": "Muži · Extraliga",
+      "title": "Šimon Ondrášik",
+      "title_em": "15 bodov v extralige",
+      "text": "Šimon Ondrášik je najproduktívnejším hráčom mužov v extralige. V 11 zápasoch má 10 gólov a 5 asistencií, proti Florku Košice strelil hetrik. Muži hrajú doma v sobotu 19. 12. o 18:00 s Detvou.",
+      "tab_title": "Šimon Ondrášik",
+      "tab_text": "10 gólov, 15 bodov",
+      "btn1_text": "Rozhovor",
+      "btn1_link": "clanky/ondrasik-minulost-sme-nechali-za-sebou-teraz-chceme-vysledky/",
+      "btn2_text": "Štatistiky",
+      "btn2_link": "#vysledky"
+    },
+    {
       "img": "img/g/d-43.jpg",
       "img_pos": "65% 30%",
       "kicker": "Dorast · Liga dorastencov Západ",
@@ -65,20 +79,6 @@
       "text": "Starší žiaci zdolali v Topoľčanoch Púchov 9:3 aj akadémiu 1. FBC Trenčín 11:4. Hetriky strelili Jakub Peřina, Samuel Sedláček a Matúš Vyskoč. V tabuľke sú druhí, dva body za lídrom.",
       "tab_title": "Starší žiaci",
       "tab_text": "Výhry 9:3 a 11:4",
-      "btn1_text": "Výsledky",
-      "btn1_link": "#vysledky",
-      "btn2_text": "Súpiska",
-      "btn2_link": "#supisky"
-    },
-    {
-      "img": "img/g/d-75.jpg",
-      "img_pos": "70% 30%",
-      "kicker": "Dorast · Liga dorastencov Západ",
-      "title": "Dorast",
-      "title_em": "vyhral 13:1",
-      "text": "Dorastenci zdolali Dubnicu na jej ihrisku 13:1. Samuel Bielik strelil hetrik a pridal asistenciu, Šimon Pješčák mal dva góly a dve asistencie. S 21 bodmi vedú tabuľku. V sobotu 12. 12. hrajú doma derby.",
-      "tab_title": "Dorast",
-      "tab_text": "Výhra 13:1",
       "btn1_text": "Výsledky",
       "btn1_link": "#vysledky",
       "btn2_text": "Súpiska",
