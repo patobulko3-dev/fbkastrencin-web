@@ -1,6 +1,20 @@
 {
   "slides": [
     {
+      "img": "img/g/d-75.jpg",
+      "img_pos": "55% 30%",
+      "kicker": "Dorast · Liga dorastencov Západ",
+      "title": "Derby",
+      "title_em": "po obrate 8:2",
+      "text": "Dorastenci zdolali v ARENE OSTROV akadémiu 1. FBC Trenčín 8:2. Za stavu 1:2 otočili, tretiu tretinu vyhrali 5:0. Samuel Bielik strelil hetrik a pridal dve asistencie. Tabuľku vedú o desať bodov.",
+      "tab_title": "Dorast",
+      "tab_text": "Výhra 8:2",
+      "btn1_text": "Výsledky",
+      "btn1_link": "#vysledky",
+      "btn2_text": "Súpiska",
+      "btn2_link": "#supisky"
+    },
+    {
       "img": "uploads/clanky/ondrasik-4.jpg",
       "img_pos": "50% 25%",
       "kicker": "Muži · Extraliga",
@@ -13,34 +27,6 @@
       "btn1_link": "clanky/ondrasik-minulost-sme-nechali-za-sebou-teraz-chceme-vysledky/",
       "btn2_text": "Štatistiky",
       "btn2_link": "#vysledky"
-    },
-    {
-      "img": "img/g/d-43.jpg",
-      "img_pos": "65% 30%",
-      "kicker": "Dorast · Liga dorastencov Západ",
-      "title": "Derby",
-      "title_em": "prvý proti druhému",
-      "text": "Dorastenci vedú tabuľku s 21 bodmi, druhá akadémia 1. FBC Trenčín má 14. V sobotu 12. 12. o 14:00 sa stretnú v ARENE OSTROV. Prvý vzájomný zápas vyhrali naši 10:3. Príďte nás podporiť!",
-      "tab_title": "Dorast",
-      "tab_text": "So 12. 12. o 14:00",
-      "btn1_text": "Program",
-      "btn1_link": "#vysledky",
-      "btn2_text": "Súpiska",
-      "btn2_link": "#supisky"
-    },
-    {
-      "img": "img/tf/mladsi-ziaci.jpg",
-      "img_pos": "50% 55%",
-      "kicker": "Mladší žiaci · Liga mladších žiakov Západ",
-      "title": "Mladší žiaci",
-      "title_em": "v sobotu v Nemšovej",
-      "text": "Mladší žiaci majú po ôsmich zápasoch 16 bodov, rovnako ako vedúca akadémia Tigri, a sú v tabuľke druhí. V sobotu 12. 12. hrajú v Nemšovej o 9:00 s Púchovom a o 11:00 s akadémiou Levi.",
-      "tab_title": "Mladší žiaci",
-      "tab_text": "So 12. 12. od 9:00",
-      "btn1_text": "Program",
-      "btn1_link": "#vysledky",
-      "btn2_text": "Súpiska",
-      "btn2_link": "#supisky"
     },
     {
       "img": "img/g/t-114.jpg",
