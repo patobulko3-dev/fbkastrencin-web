@@ -1,6 +1,20 @@
 {
   "slides": [
     {
+      "img": "img/tf/mladsi-ziaci.jpg",
+      "img_pos": "50% 60%",
+      "kicker": "Mladší žiaci · Liga mladších žiakov Západ",
+      "title": "19 gólov",
+      "title_em": "v Nemšovej",
+      "text": "Mladší žiaci zdolali v Nemšovej Púchov 19:6, už po prvej tretine viedli 9:4. V druhom zápase prehrali s akadémiou 1. FBC Trenčín Levi 4:6. V tabuľke sú tretí, bod za lídrom.",
+      "tab_title": "Mladší žiaci",
+      "tab_text": "Výhra 19:6",
+      "btn1_text": "Výsledky",
+      "btn1_link": "#vysledky",
+      "btn2_text": "Súpiska",
+      "btn2_link": "#supisky"
+    },
+    {
       "img": "img/g/d-75.jpg",
       "img_pos": "55% 30%",
       "kicker": "Dorast · Liga dorastencov Západ",
