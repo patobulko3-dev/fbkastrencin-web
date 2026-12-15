@@ -1,6 +1,20 @@
 {
   "slides": [
     {
+      "img": "img/gm/ts-018.jpg",
+      "img_pos": "50% 20%",
+      "kicker": "Muži · Extraliga",
+      "title": "Matúš Malík",
+      "title_em": "10 asistencií",
+      "text": "Matúš Malík je najlepším nahrávačom mužov v extralige. V 11 zápasoch má 10 asistencií a 4 góly, pri výhre 8:3 v Nižnej si pripísal 2+2. V sobotu 19. 12. o 18:00 hrajú muži doma s Detvou.",
+      "tab_title": "Matúš Malík",
+      "tab_text": "10 asistencií, 14 bodov",
+      "btn1_text": "Štatistiky",
+      "btn1_link": "#vysledky",
+      "btn2_text": "Súpiska",
+      "btn2_link": "#supisky"
+    },
+    {
       "img": "img/tf/mladsi-ziaci.jpg",
       "img_pos": "50% 60%",
       "kicker": "Mladší žiaci · Liga mladších žiakov Západ",
@@ -41,34 +55,6 @@
       "btn1_link": "clanky/ondrasik-minulost-sme-nechali-za-sebou-teraz-chceme-vysledky/",
       "btn2_text": "Štatistiky",
       "btn2_link": "#vysledky"
-    },
-    {
-      "img": "img/g/t-114.jpg",
-      "img_pos": "45% 30%",
-      "kicker": "Dorast a juniori · Štatistiky",
-      "title": "Samuel Bielik",
-      "title_em": "25 gólov v sezóne",
-      "text": "Samuel Bielik je najproduktívnejším hráčom dorastu aj juniorov. V lige dorastencov má 18 gólov a 5 asistencií v siedmich zápasoch, v extralige juniorov 7 gólov a 8 asistencií. V sobotu 12. 12. hrá dorast derby.",
-      "tab_title": "Samuel Bielik",
-      "tab_text": "25 gólov, 38 bodov",
-      "btn1_text": "Štatistiky",
-      "btn1_link": "#vysledky",
-      "btn2_text": "Súpiska",
-      "btn2_link": "#supisky"
-    },
-    {
-      "img": "uploads/clanky/slosar-1.jpg",
-      "img_pos": "60% 30%",
-      "kicker": "Muži · Extraliga",
-      "title": "Denis Šlosár",
-      "title_em": "má 20 rokov",
-      "text": "Brankár mužov Denis Šlosár dnes oslavuje 20. narodeniny. V tejto sezóne odchytal v extralige tri zápasy s úspešnosťou zákrokov 82,95 % a podržal tím aj pri výhre 5:4 nad Tsunami. Všetko najlepšie, Denis!",
-      "tab_title": "Denis Šlosár",
-      "tab_text": "20. narodeniny",
-      "btn1_text": "Rozhovor",
-      "btn1_link": "clanky/denis-slosar-brankar-musi-byt-pokojny-a-verit-sebe-aj-spoluhracom/",
-      "btn2_text": "Súpiska",
-      "btn2_link": "#supisky"
     },
     {
       "img": "img/tf/starsi-ziaci.jpg",
