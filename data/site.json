@@ -1,6 +1,20 @@
 {
   "slides": [
     {
+      "img": "img/g/j-152.jpg",
+      "img_pos": "69% 38%",
+      "kicker": "Dorast a juniori · Narodeniny",
+      "title": "Jakub Minárik",
+      "title_em": "15 rokov, 15 gólov",
+      "text": "Útočník Jakub Minárik dnes oslavuje 15. narodeniny. V tejto sezóne strelil 15 gólov: 11 v lige dorastencov a 4 v extralige juniorov. Všetko najlepšie, Jakub!",
+      "tab_title": "Jakub Minárik",
+      "tab_text": "15. narodeniny",
+      "btn1_text": "Súpiska",
+      "btn1_link": "#supisky",
+      "btn2_text": "Štatistiky",
+      "btn2_link": "#vysledky"
+    },
+    {
       "img": "img/gm/ts-018.jpg",
       "img_pos": "50% 20%",
       "kicker": "Muži · Extraliga",
