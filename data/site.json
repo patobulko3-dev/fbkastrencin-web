@@ -1,6 +1,20 @@
 {
   "slides": [
     {
+      "img": "img/tf/starsi-ziaci.jpg",
+      "img_pos": "76% 55%",
+      "kicker": "Starší žiaci · Liga starších žiakov Západ",
+      "title": "Jakub Mišák Janovič",
+      "title_em": "97 % zákrokov",
+      "text": "Brankár starších žiakov Jakub Mišák Janovič má v lige úspešnosť zákrokov 97,14 %, najvyššiu v klube. Z 35 striel inkasoval jediný gól a v Topoľčanoch chytal pri výhrach nad Púchovom aj akadémiou 1. FBC Trenčín.",
+      "tab_title": "Jakub Mišák Janovič",
+      "tab_text": "97,14 % zákrokov",
+      "btn1_text": "Štatistiky",
+      "btn1_link": "#vysledky",
+      "btn2_text": "Súpiska",
+      "btn2_link": "#supisky"
+    },
+    {
       "img": "img/g/j-152.jpg",
       "img_pos": "57% 38%",
       "kicker": "Juniori · Extraliga",
@@ -69,20 +83,6 @@
       "btn1_link": "clanky/ondrasik-minulost-sme-nechali-za-sebou-teraz-chceme-vysledky/",
       "btn2_text": "Štatistiky",
       "btn2_link": "#vysledky"
-    },
-    {
-      "img": "img/tf/starsi-ziaci.jpg",
-      "img_pos": "50% 40%",
-      "kicker": "Starší žiaci · Liga starších žiakov Západ",
-      "title": "Dve výhry",
-      "title_em": "a tri hetriky",
-      "text": "Starší žiaci zdolali v Topoľčanoch Púchov 9:3 aj akadémiu 1. FBC Trenčín 11:4. Hetriky strelili Jakub Peřina, Samuel Sedláček a Matúš Vyskoč. V tabuľke sú druhí, dva body za lídrom.",
-      "tab_title": "Starší žiaci",
-      "tab_text": "Výhry 9:3 a 11:4",
-      "btn1_text": "Výsledky",
-      "btn1_link": "#vysledky",
-      "btn2_text": "Súpiska",
-      "btn2_link": "#supisky"
     },
     {
       "img": "img/gm/sab-5.jpg",
