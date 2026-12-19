@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T11:10:01.735Z",
+ "updated": "2026-12-19T15:49:19.619Z",
  "season": "2026/27",
  "cats": {
   "muzi": {
@@ -205,16 +205,6 @@
    "league": "Macron Extraliga juniorov",
    "played": [
     [
-     "11.10.",
-     "FaBK ATU Košice",
-     "12:5",
-     "P",
-     "ARENA OSTROV",
-     0,
-     "2026-10-11",
-     "1244/137928"
-    ],
-    [
      "15.10.",
      "FBC Grasshoppers AC UNIZA Žilina",
      "4:5",
@@ -263,18 +253,19 @@
      0,
      "2026-11-26",
      "1244/137935"
+    ],
+    [
+     "19.12.",
+     "FBC Mikuláš Academy Prešov",
+     "4:3",
+     "V",
+     "ARENA OSTROV",
+     1,
+     "2026-12-19",
+     "1244/137947"
     ]
    ],
    "next": [
-    [
-     "19.12.",
-     "So",
-     "15:00",
-     "FBC Mikuláš Academy Prešov",
-     "ARENA OSTROV",
-     1,
-     "2026-12-19"
-    ],
     [
      "20.12.",
      "Ne",
@@ -301,20 +292,29 @@
      "t.b.a.",
      1,
      "2027-01-17"
+    ],
+    [
+     "24.1.",
+     "Ne",
+     "0:00",
+     "Oxdog Snipers Bratislava",
+     "t.b.a.",
+     0,
+     "2027-01-24"
     ]
    ],
    "table": [
     [
-     "Oxdog Snipers Bratislava",
-     10,
-     "87:46",
-     21,
+     "FBC Grasshoppers AC UNIZA Žilina",
+     11,
+     "72:54",
+     24,
      0
     ],
     [
-     "FBC Grasshoppers AC UNIZA Žilina",
+     "Oxdog Snipers Bratislava",
      10,
-     "66:51",
+     "87:46",
      21,
      0
     ],
@@ -348,14 +348,14 @@
     ],
     [
      "ŠK LIDO Alfa Business Partnership Prírodovedec Ružinov",
-     10,
-     "50:84",
+     11,
+     "53:90",
      4,
      0
     ]
    ],
    "place": "5.",
-   "score": "51:65",
+   "score": "55:68",
    "pts": 9,
    "zones": false
   },
@@ -6094,236 +6094,6 @@
     "Tomáš Beňo"
    ]
   },
-  "1244/137928": {
-   "v": 2,
-   "ev": [
-    {
-     "t": "01:20",
-     "s": 0,
-     "q": "1. tretina",
-     "k": "g",
-     "sc": "1:0",
-     "p": "Matej Kender",
-     "a": "Matej Rosič"
-    },
-    {
-     "t": "06:33",
-     "s": 0,
-     "q": "1. tretina",
-     "k": "g",
-     "sc": "2:0",
-     "p": "Daniel Petrašovič",
-     "a": "Oliver Olekšák"
-    },
-    {
-     "t": "07:37",
-     "s": 0,
-     "q": "1. tretina",
-     "k": "g",
-     "sc": "3:0",
-     "p": "Matej Rosič",
-     "a": "Samuel Belovič"
-    },
-    {
-     "t": "13:00",
-     "s": 0,
-     "q": "1. tretina",
-     "k": "g",
-     "sc": "4:0",
-     "p": "Matej Rosič",
-     "a": "Samuel Belovič"
-    },
-    {
-     "t": "15:23",
-     "s": 0,
-     "q": "1. tretina",
-     "k": "g",
-     "sc": "5:0",
-     "p": "Matej Kender",
-     "a": "Samuel Belovič"
-    },
-    {
-     "t": "16:07",
-     "s": 1,
-     "q": "1. tretina",
-     "k": "p",
-     "m": "2",
-     "p": "Marco Olekšák",
-     "r": "Nedovolené vrážanie"
-    },
-    {
-     "t": "21:09",
-     "s": 1,
-     "q": "2. tretina",
-     "k": "p",
-     "m": "2",
-     "p": "Andrej Koprda",
-     "r": "Nedovolené vrážanie"
-    },
-    {
-     "t": "21:43",
-     "s": 0,
-     "q": "2. tretina",
-     "k": "g",
-     "sc": "6:0",
-     "x": "PH1",
-     "p": "Nicolas Fedorčák",
-     "a": "Samuel Belovič"
-    },
-    {
-     "t": "23:15",
-     "s": 0,
-     "q": "2. tretina",
-     "k": "p",
-     "m": "2",
-     "p": "Goran Muranský",
-     "r": "Priestupky florbalkou"
-    },
-    {
-     "t": "27:41",
-     "s": 1,
-     "q": "2. tretina",
-     "k": "g",
-     "sc": "6:1",
-     "p": "Alex Oravec"
-    },
-    {
-     "t": "28:20",
-     "s": 0,
-     "q": "2. tretina",
-     "k": "g",
-     "sc": "7:1",
-     "p": "Martin Guľaš",
-     "a": "Matej Kender"
-    },
-    {
-     "t": "29:00",
-     "s": 0,
-     "q": "2. tretina",
-     "k": "g",
-     "sc": "8:1",
-     "p": "Martin Tormásy",
-     "a": "Filip Šimek"
-    },
-    {
-     "t": "32:22",
-     "s": 0,
-     "q": "2. tretina",
-     "k": "g",
-     "sc": "9:1",
-     "p": "Martin Tormásy",
-     "a": "Goran Muranský"
-    },
-    {
-     "t": "32:47",
-     "s": 0,
-     "q": "2. tretina",
-     "k": "p",
-     "m": "2",
-     "p": "Ivan Karásek",
-     "r": "Priestupky florbalkou"
-    },
-    {
-     "t": "38:18",
-     "s": 1,
-     "q": "2. tretina",
-     "k": "g",
-     "sc": "9:2",
-     "p": "Daniel Beňovič",
-     "a": "Tomáš Oravec"
-    },
-    {
-     "t": "40:00",
-     "s": 0,
-     "q": "3. tretina",
-     "k": "p",
-     "m": "2",
-     "p": "Daniel Petrašovič",
-     "r": "Priestupky florbalkou"
-    },
-    {
-     "t": "43:11",
-     "s": 1,
-     "q": "3. tretina",
-     "k": "g",
-     "sc": "9:3",
-     "p": "Samuel Bielik",
-     "a": "Daniel Beňovič"
-    },
-    {
-     "t": "45:36",
-     "s": 0,
-     "q": "3. tretina",
-     "k": "g",
-     "sc": "10:3",
-     "p": "Martin Tormásy"
-    },
-    {
-     "t": "49:21",
-     "s": 0,
-     "q": "3. tretina",
-     "k": "g",
-     "sc": "11:3",
-     "p": "Alex Rosenberger",
-     "a": "Martin Tormásy"
-    },
-    {
-     "t": "52:42",
-     "s": 1,
-     "q": "3. tretina",
-     "k": "g",
-     "sc": "11:4",
-     "p": "Miroslav Slávik",
-     "a": "Tomáš Huňa"
-    },
-    {
-     "t": "54:36",
-     "s": 1,
-     "q": "3. tretina",
-     "k": "g",
-     "sc": "11:5",
-     "p": "Alex Oravec",
-     "a": "Nicolas Pasqualon"
-    },
-    {
-     "t": "56:13",
-     "s": 0,
-     "q": "3. tretina",
-     "k": "g",
-     "sc": "12:5",
-     "p": "Alex Rosenberger",
-     "a": "Vladimír Gyöngyösi"
-    }
-   ],
-   "st": {
-    "g": [
-     "12",
-     "5"
-    ],
-    "sh": [
-     "30",
-     "23"
-    ],
-    "sv": [
-     "18",
-     "18"
-    ],
-    "pp": [
-     "1/2",
-     "0/3"
-    ],
-    "pk": [
-     "3/3",
-     "1/2"
-    ]
-   },
-   "per": "(5:0, 4:2, 3:3)",
-   "sp": 25,
-   "ref": [
-    "Ján Kubaščík",
-    "Gabriel Nagy"
-   ]
-  },
   "1244/137921": {
    "v": 2,
    "ev": [
@@ -7187,6 +6957,155 @@
    "ref": [
     "Mathias Machotka",
     "Ondrej Bihal"
+   ]
+  },
+  "1244/137947": {
+   "v": 2,
+   "ev": [
+    {
+     "t": "06:17",
+     "s": 0,
+     "q": "1. tretina",
+     "k": "p",
+     "m": "2",
+     "p": "Tomáš Oravec",
+     "r": "Hra na zemi"
+    },
+    {
+     "t": "09:07",
+     "s": 0,
+     "q": "1. tretina",
+     "k": "g",
+     "sc": "1:0",
+     "p": "Tomáš Huňa",
+     "a": "Alex Oravec"
+    },
+    {
+     "t": "19:12",
+     "s": 1,
+     "q": "1. tretina",
+     "k": "g",
+     "sc": "1:1",
+     "p": "Miloš Turík",
+     "a": "Jakub Turčan"
+    },
+    {
+     "t": "19:40",
+     "s": 0,
+     "q": "1. tretina",
+     "k": "g",
+     "sc": "2:1",
+     "p": "Nicolas Pasqualon",
+     "a": "Tomáš Kordoš"
+    },
+    {
+     "t": "29:28",
+     "s": 0,
+     "q": "2. tretina",
+     "k": "g",
+     "sc": "3:1",
+     "p": "Andrej Koprda"
+    },
+    {
+     "t": "31:00",
+     "s": 0,
+     "q": "2. tretina",
+     "k": "p",
+     "m": "2",
+     "p": "Alex Oravec",
+     "r": "Nedovolené vrážanie"
+    },
+    {
+     "t": "33:39",
+     "s": 0,
+     "q": "2. tretina",
+     "k": "p",
+     "m": "2",
+     "p": "Alex Trtík",
+     "r": "Priestupky florbalkou"
+    },
+    {
+     "t": "37:38",
+     "s": 1,
+     "q": "2. tretina",
+     "k": "p",
+     "m": "2",
+     "p": "Michal Eštok",
+     "r": "Priestupky florbalkou"
+    },
+    {
+     "t": "46:55",
+     "s": 0,
+     "q": "3. tretina",
+     "k": "p",
+     "m": "2",
+     "p": "Andrej Koprda",
+     "r": "Hra rukou"
+    },
+    {
+     "t": "48:48",
+     "s": 1,
+     "q": "3. tretina",
+     "k": "g",
+     "sc": "3:2",
+     "x": "PH1",
+     "p": "Jakub Kurečko",
+     "a": "Mario Berger"
+    },
+    {
+     "t": "51:54",
+     "s": 1,
+     "q": "3. tretina",
+     "k": "g",
+     "sc": "3:3",
+     "p": "Denis Leško",
+     "a": "Samuel Horenský"
+    },
+    {
+     "t": "54:47",
+     "s": 1,
+     "q": "3. tretina",
+     "k": "p",
+     "m": "2",
+     "p": "Jakub Jančok",
+     "r": "Nedovolená vzdialenosť"
+    },
+    {
+     "t": "58:00",
+     "s": 0,
+     "q": "3. tretina",
+     "k": "g",
+     "sc": "4:3",
+     "p": "Miroslav Slávik",
+     "a": "Jakub Minárik"
+    }
+   ],
+   "st": {
+    "g": [
+     "0",
+     "0"
+    ],
+    "sh": [
+     "0",
+     "0"
+    ],
+    "sv": [
+     "0",
+     "0"
+    ],
+    "pp": [
+     "0/0",
+     "0/0"
+    ],
+    "pk": [
+     "0/0",
+     "0/0"
+    ]
+   },
+   "per": "(2:1, 1:0, 1:2)",
+   "ref": [
+    "Kamil Sojka",
+    "Libor Gavlas"
    ]
   },
   "1262/138418": {
