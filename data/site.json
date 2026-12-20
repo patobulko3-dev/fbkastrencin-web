@@ -1,6 +1,20 @@
 {
   "slides": [
     {
+      "img": "img/gm/sab-10.jpg",
+      "img_pos": "40% 30%",
+      "kicker": "Muži · Extraliga",
+      "title": "Výhra 9:3",
+      "title_em": "s hetrikom Oravca",
+      "text": "Muži zdolali v ARENE OSTROV Detvu 9:3, po druhej tretine viedli 7:3. Šimon Oravec strelil hetrik, Matúš Malík a Michal Daranský pridali gól a asistenciu. V tabuľke sú piati s 20 bodmi.",
+      "tab_title": "Muži",
+      "tab_text": "Výhra 9:3",
+      "btn1_text": "Výsledky",
+      "btn1_link": "#vysledky",
+      "btn2_text": "Súpiska",
+      "btn2_link": "#supisky"
+    },
+    {
       "img": "img/g/d-43.jpg",
       "img_pos": "60% 30%",
       "kicker": "Dorast · Liga dorastencov Západ",
@@ -23,34 +37,6 @@
       "text": "Brankár starších žiakov Jakub Mišák Janovič má v lige úspešnosť zákrokov 97,14 %, najvyššiu v klube. Z 35 striel inkasoval jediný gól a v Topoľčanoch chytal pri výhrach nad Púchovom aj akadémiou 1. FBC Trenčín.",
       "tab_title": "Jakub Mišák Janovič",
       "tab_text": "97,14 % zákrokov",
-      "btn1_text": "Štatistiky",
-      "btn1_link": "#vysledky",
-      "btn2_text": "Súpiska",
-      "btn2_link": "#supisky"
-    },
-    {
-      "img": "img/g/j-152.jpg",
-      "img_pos": "57% 38%",
-      "kicker": "Juniori · Extraliga",
-      "title": "Daniel Beňovič",
-      "title_em": "8 gólov v extralige",
-      "text": "Daniel Beňovič je najlepším strelcom juniorov v extralige. V 9 zápasoch má 8 gólov a 3 asistencie, v Ružinove strelil hetrik vrátane víťazného gólu v predĺžení. V sobotu 19. 12. o 15:00 hrajú juniori doma s Prešovom.",
-      "tab_title": "Daniel Beňovič",
-      "tab_text": "8 gólov, 11 bodov",
-      "btn1_text": "Štatistiky",
-      "btn1_link": "#vysledky",
-      "btn2_text": "Súpiska",
-      "btn2_link": "#supisky"
-    },
-    {
-      "img": "img/gm/ts-018.jpg",
-      "img_pos": "50% 20%",
-      "kicker": "Muži · Extraliga",
-      "title": "Matúš Malík",
-      "title_em": "10 asistencií",
-      "text": "Matúš Malík je najlepším nahrávačom mužov v extralige. V 11 zápasoch má 10 asistencií a 4 góly, pri výhre 8:3 v Nižnej si pripísal 2+2. V sobotu 19. 12. o 18:00 hrajú muži doma s Detvou.",
-      "tab_title": "Matúš Malík",
-      "tab_text": "10 asistencií, 14 bodov",
       "btn1_text": "Štatistiky",
       "btn1_link": "#vysledky",
       "btn2_text": "Súpiska",
@@ -83,20 +69,6 @@
       "btn1_link": "#vysledky",
       "btn2_text": "Súpiska",
       "btn2_link": "#supisky"
-    },
-    {
-      "img": "uploads/clanky/ondrasik-4.jpg",
-      "img_pos": "50% 25%",
-      "kicker": "Muži · Extraliga",
-      "title": "Šimon Ondrášik",
-      "title_em": "15 bodov v extralige",
-      "text": "Šimon Ondrášik je najproduktívnejším hráčom mužov v extralige. V 11 zápasoch má 10 gólov a 5 asistencií, proti Florku Košice strelil hetrik. Muži hrajú doma v sobotu 19. 12. o 18:00 s Detvou.",
-      "tab_title": "Šimon Ondrášik",
-      "tab_text": "10 gólov, 15 bodov",
-      "btn1_text": "Rozhovor",
-      "btn1_link": "clanky/ondrasik-minulost-sme-nechali-za-sebou-teraz-chceme-vysledky/",
-      "btn2_text": "Štatistiky",
-      "btn2_link": "#vysledky"
     },
     {
       "img": "img/h/nabor.jpg",
