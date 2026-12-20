@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T10:43:48.325Z",
+ "updated": "2026-12-20T16:03:17.310Z",
  "season": "2026/27",
  "cats": {
   "muzi": {
@@ -205,16 +205,6 @@
    "league": "Macron Extraliga juniorov",
    "played": [
     [
-     "15.10.",
-     "FBC Grasshoppers AC UNIZA Žilina",
-     "4:5",
-     "P",
-     "ARENA OSTROV",
-     1,
-     "2026-10-15",
-     "1244/137921"
-    ],
-    [
      "25.10.",
      "1. FBC Trenčín",
      "3:8",
@@ -263,18 +253,19 @@
      1,
      "2026-12-19",
      "1244/137947"
+    ],
+    [
+     "20.12.",
+     "FaBK ATU Košice",
+     "1:4",
+     "P",
+     "ARENA OSTROV",
+     1,
+     "2026-12-20",
+     "1244/137949"
     ]
    ],
    "next": [
-    [
-     "20.12.",
-     "Ne",
-     "16:00",
-     "FaBK ATU Košice",
-     "ARENA OSTROV",
-     1,
-     "2026-12-20"
-    ],
     [
      "10.1.",
      "Ne",
@@ -301,6 +292,15 @@
      "t.b.a.",
      0,
      "2027-01-24"
+    ],
+    [
+     "31.1.",
+     "Ne",
+     "0:00",
+     "FBC Grasshoppers AC UNIZA Žilina",
+     "t.b.a.",
+     1,
+     "2027-01-31"
     ]
    ],
    "table": [
@@ -327,9 +327,9 @@
     ],
     [
      "FBC Mikuláš Academy Prešov",
-     10,
-     "50:49",
-     16,
+     11,
+     "57:55",
+     18,
      0
     ],
     [
@@ -341,9 +341,9 @@
     ],
     [
      "1. FBC Trenčín",
-     10,
-     "57:94",
-     8,
+     11,
+     "63:101",
+     9,
      0
     ],
     [
@@ -355,7 +355,7 @@
     ]
    ],
    "place": "5.",
-   "score": "55:68",
+   "score": "56:72",
    "pts": 12,
    "zones": false
   },
@@ -3263,6 +3263,21 @@
       "1+1"
      ]
     ]
+   ],
+   [
+    "SEDLÁČEK, Karol",
+    [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    [
+     "Iné ligy|191|173|212|385|18",
+     "Turnaje|50|32|40|72|10"
+    ],
+    []
    ]
   ],
   "dorast": [
@@ -6104,119 +6119,6 @@
     "Libor Gavlas"
    ]
   },
-  "1244/137921": {
-   "v": 2,
-   "ev": [
-    {
-     "t": "02:22",
-     "s": 0,
-     "q": "1. tretina",
-     "k": "g",
-     "sc": "1:0",
-     "p": "Alex Trtík",
-     "a": "Matej Zverbík"
-    },
-    {
-     "t": "10:43",
-     "s": 0,
-     "q": "1. tretina",
-     "k": "g",
-     "sc": "2:0",
-     "p": "Alex Trtík",
-     "a": "Miroslav Slávik"
-    },
-    {
-     "t": "14:46",
-     "s": 1,
-     "q": "1. tretina",
-     "k": "g",
-     "sc": "2:1",
-     "p": "Max Novák",
-     "a": "Jakub Pokorný"
-    },
-    {
-     "t": "19:59",
-     "s": 1,
-     "q": "1. tretina",
-     "k": "g",
-     "sc": "2:2",
-     "p": "Oliver Katreniak",
-     "a": "Jakub Pokorný"
-    },
-    {
-     "t": "32:27",
-     "s": 0,
-     "q": "2. tretina",
-     "k": "g",
-     "sc": "3:2",
-     "p": "Jakub Minárik",
-     "a": "Tomáš Huňa"
-    },
-    {
-     "t": "44:30",
-     "s": 1,
-     "q": "3. tretina",
-     "k": "g",
-     "sc": "3:3",
-     "p": "Matej Gáborík",
-     "a": "Max Novák"
-    },
-    {
-     "t": "51:48",
-     "s": 1,
-     "q": "3. tretina",
-     "k": "g",
-     "sc": "3:4",
-     "p": "Tomáš Jamriška",
-     "a": "Michal Pohančaník"
-    },
-    {
-     "t": "51:54",
-     "s": 1,
-     "q": "3. tretina",
-     "k": "g",
-     "sc": "3:5",
-     "p": "Alex Pokorný",
-     "a": "Matej Pokorný"
-    },
-    {
-     "t": "58:20",
-     "s": 0,
-     "q": "3. tretina",
-     "k": "g",
-     "sc": "4:5",
-     "p": "Samuel Bielik"
-    }
-   ],
-   "st": {
-    "g": [
-     "4",
-     "5"
-    ],
-    "sh": [
-     "30",
-     "32"
-    ],
-    "sv": [
-     "27",
-     "26"
-    ],
-    "pp": [
-     "0/0",
-     "0/0"
-    ],
-    "pk": [
-     "0/0",
-     "0/0"
-    ]
-   },
-   "per": "(2:2, 1:0, 1:3)",
-   "sp": 38,
-   "ref": [
-    "Martin Mésaroš",
-    "Tomáš Bulejčík"
-   ]
-  },
   "1244/137931": {
    "v": 2,
    "ev": [
@@ -7116,6 +7018,84 @@
    "ref": [
     "Kamil Sojka",
     "Libor Gavlas"
+   ]
+  },
+  "1244/137949": {
+   "v": 2,
+   "ev": [
+    {
+     "t": "23:20",
+     "s": 1,
+     "q": "2. tretina",
+     "k": "g",
+     "sc": "0:1",
+     "p": "Daniel Petrašovič",
+     "a": "Samuel Belovič"
+    },
+    {
+     "t": "27:31",
+     "s": 0,
+     "q": "2. tretina",
+     "k": "g",
+     "sc": "1:1",
+     "p": "Samuel Bielik",
+     "a": "Karol Sedláček"
+    },
+    {
+     "t": "30:20",
+     "s": 1,
+     "q": "2. tretina",
+     "k": "g",
+     "sc": "1:2",
+     "p": "Maxim Rigo",
+     "a": "Martin Tormásy"
+    },
+    {
+     "t": "37:41",
+     "s": 1,
+     "q": "2. tretina",
+     "k": "g",
+     "sc": "1:3",
+     "p": "Alex Rosenberger",
+     "a": "Adam Dudinský"
+    },
+    {
+     "t": "38:35",
+     "s": 1,
+     "q": "2. tretina",
+     "k": "g",
+     "sc": "1:4",
+     "p": "Martin Tormásy",
+     "a": "Samuel Belovič"
+    }
+   ],
+   "st": {
+    "g": [
+     "0",
+     "0"
+    ],
+    "sh": [
+     "0",
+     "0"
+    ],
+    "sv": [
+     "0",
+     "0"
+    ],
+    "pp": [
+     "0/0",
+     "0/0"
+    ],
+    "pk": [
+     "0/0",
+     "0/0"
+    ]
+   },
+   "per": "(0:0, 1:4, -:-)",
+   "sp": 37,
+   "ref": [
+    "Tomáš Bulejčík",
+    "Timotej Orság"
    ]
   },
   "1262/138418": {
