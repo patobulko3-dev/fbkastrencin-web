@@ -1,6 +1,20 @@
 {
   "slides": [
     {
+      "img": "img/g/j-152.jpg",
+      "img_pos": "40% 40%",
+      "kicker": "Juniori · Extraliga juniorov",
+      "title": "Výhra 4:3",
+      "title_em": "v samom závere",
+      "text": "Juniori zdolali v ARENE OSTROV Prešov 4:3. Hostia stiahli vedenie 3:1, víťazný gól strelil dve minúty pred koncom Miroslav Slávik. Brankár Richard Ondriš zneškodnil 24 striel.",
+      "tab_title": "Juniori",
+      "tab_text": "Výhra 4:3",
+      "btn1_text": "Výsledky",
+      "btn1_link": "#vysledky",
+      "btn2_text": "Súpiska",
+      "btn2_link": "#supisky"
+    },
+    {
       "img": "img/gm/sab-10.jpg",
       "img_pos": "40% 30%",
       "kicker": "Muži · Extraliga",
