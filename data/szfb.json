@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T20:32:28.860Z",
+ "updated": "2026-12-21T00:21:06.659Z",
  "season": "2026/27",
  "cats": {
   "muzi": {
@@ -623,46 +623,10 @@
     ]
    ],
    "next": [],
-   "table": [
-    [
-     "FBK AS Trenčín",
-     8,
-     "94:29",
-     24,
-     1
-    ],
-    [
-     "1. FBC Trenčín akadémia",
-     8,
-     "53:58",
-     14,
-     0
-    ],
-    [
-     "ŠK Slávia SPU DFA Nitra",
-     8,
-     "69:71",
-     12,
-     0
-    ],
-    [
-     "ŠK VICTORY STARS Dubnica nad Váhom",
-     8,
-     "43:75",
-     4,
-     0
-    ],
-    [
-     "FBK Púchov",
-     8,
-     "53:79",
-     4,
-     0
-    ]
-   ],
-   "place": "1.",
+   "table": null,
+   "place": "–",
    "score": "94:29",
-   "pts": 24,
+   "pts": 0,
    "zones": false
   },
   "sz": {
