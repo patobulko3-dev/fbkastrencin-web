@@ -50,7 +50,7 @@ news.sort((a, b) => b.date.localeCompare(a.date));
 
 const CSS = `:root{--red:#c21f26;--red-deep:#8c0019;--ink:#1d1517;--muted:#6e6264;--bg:#f7f5f5;--surface:#fff;--line:#e6dfe0;--display:"Big Shoulders Display","Arial Narrow",Impact,sans-serif}
 @media (prefers-color-scheme: dark){:root{--red:#e0383f;--ink:#f4eeef;--muted:#b0a3a5;--bg:#141012;--surface:#1e181a;--line:#352c2e}}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 Lato,system-ui,sans-serif}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 Inter,system-ui,sans-serif}
 a{color:var(--red)}
 header{background:var(--red);color:#fff;position:sticky;top:0;z-index:5}header .w{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px;max-width:1160px}
 .w{max-width:760px;margin:0 auto;padding:0 16px}header a{color:#fff;text-decoration:none;font-family:var(--display);font-weight:800;text-transform:uppercase;letter-spacing:.04em}
@@ -60,7 +60,7 @@ header{background:var(--red);color:#fff;position:sticky;top:0;z-index:5}header .
 time{display:block;margin-top:34px;font-size:.78rem;font-weight:900;letter-spacing:.14em;text-transform:uppercase;color:var(--red)}
 h1{font-family:var(--display);font-weight:900;font-size:clamp(2.2rem,6vw,3.6rem);line-height:.95;text-transform:uppercase;margin:10px 0 18px;text-wrap:balance}
 .perex{font-size:1.18rem;font-weight:700;line-height:1.55;border-left:4px solid var(--red);padding-left:16px;margin:0 0 26px}
-article p{margin:0 0 1.1em}article>p:first-child{font-size:1.18rem;font-weight:700;line-height:1.55;border-left:4px solid var(--red);padding-left:16px;margin-bottom:26px}article img{display:block;width:100%;height:auto;border-radius:12px;margin:28px 0}
+article p{margin:0 0 1.1em;text-align:justify;hyphens:auto;-webkit-hyphens:auto}article>p:first-child{font-size:1.18rem;font-weight:700;line-height:1.55;border-left:4px solid var(--red);padding-left:16px;margin-bottom:26px}article img{display:block;width:100%;height:auto;border-radius:12px;margin:28px 0}
 article blockquote{margin:24px 0;padding:14px 20px;background:var(--surface);border-left:4px solid var(--red);border-radius:0 10px 10px 0;font-weight:700}
 article blockquote p{margin:0}article strong{font-weight:900}
 .more{margin-top:56px;padding-top:26px;border-top:1px solid var(--line)}
@@ -81,7 +81,7 @@ const shell = (title, desc, ogImage, depth, inner) => `<!doctype html>
 <meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}">
 ${ogImage ? `<meta property="og:image" content="https://www.fbkastrencin.sk/${esc(ogImage)}">` : ''}
 <link rel="icon" type="image/png" href="${depth}img/l/astn.png">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@800;900&family=Lato:wght@400;700;900&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@800;900&family=Inter:ital,wght@0,400;0,700;0,900;1,400&display=swap">
 <style>${CSS}</style></head><body>
 <header><div class="w"><a class="brand" href="${depth}"><img src="${depth}img/l/astn-white.png" alt="">AS Trenčín</a><a href="${depth}clanky/">Všetky články</a></div></header>
 ${inner}

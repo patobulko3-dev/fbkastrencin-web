@@ -5,7 +5,7 @@ perex: "Dve jednoduché otázky, dve odpovede. Krátky pohľad do zákulisia sob
 image: /uploads/clanky/charita-detva.jpg
 ---
 
-Dnešný deň začneme tým, ako to všetko začalo. Prečítajte si krátky pohľad do zákulisia sobotného charitatívneho zápasu extraligových mužov FBK AS Trenčín, ktorý pripravil celý klub.
+Sobotný večer v Arene Ostrov nebol len o florbale. Extraligový duel s DTF Detva, ktorý muži vyhrali 9:3, sa premenil na veľkú vianočnú akciu pomoci. Medovníky, ktoré zdobili naši hráči, tombola plná cien od partnerov a rodičov aj mikulášske čiapky, to všetko s jediným cieľom: pomôcť ženám a deťom, ktoré našli útočisko v Azylovom centre LUNA. Ako sa celá myšlienka zrodila a prečo je pre klub taká dôležitá? Na dve otázky odpovedal športový riaditeľ a šéftréner klubu Patrik Bulko.
 
 **Ako sa zrodila myšlienka organizácie charitatívneho zápasu?**
 
@@ -25,7 +25,7 @@ Celé to následne zaklincoval náš tréner Feri Nováček, ktorý spomenul **A
 
 Našich hráčov od mladého veku vedieme k slušnosti, pokore, ale rovnako aj k solidarite. Sme pomerne veľký klub, a preto si myslím, že máme významnú spoločenskú zodpovednosť. Povedali sme si, že nie je lepší spôsob, ako ukázať hráčom solidaritu, než ju realizovať priamo v praxi. A to sa nám podarilo viac než skvele.
 
-![](/uploads/clanky/charita-detva-2.jpg)
+![](/uploads/clanky/charita-detva-tombola.jpg)
 
 Pri prvom ročníku sme si povedali, že každé euro je dôležité, no v kútiku duše sme dúfali, že sa nám podarí vyzbierať aspoň zopár stoviek. Dnes už vieme povedať, že suma, ktorú v utorok darujeme Azylovému centru LUNA, bude s najvyššou pravdepodobnosťou **štvorciferná**. A to je snáď najlepšia bodka za rokom 2026.
 
@@ -33,6 +33,6 @@ Pri prvom ročníku sme si povedali, že každé euro je dôležité, no v kúti
 
 **Ďakujeme všetkým, ktorí akýmkoľvek spôsobom a v akejkoľvek forme prispeli svojou troškou.** 🫶
 
-*Ing. Patrik Bulko, PhD., športový riaditeľ a šéftréner FBK AS Trenčín*
+*Patrik Bulko*
 
 *Foto: Daniel Hurinský*
