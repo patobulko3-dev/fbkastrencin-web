@@ -1,6 +1,20 @@
 {
   "slides": [
     {
+      "img": "uploads/clanky/charita-detva.jpg",
+      "img_pos": "50% 45%",
+      "kicker": "Klub · Charitatívny zápas",
+      "title": "Solidarita",
+      "title_em": "nie je len klišé",
+      "text": "Charitatívny zápas s Detvou pomohol Azylovému centru LUNA. Patrik Bulko prezradil, ako sa myšlienka zrodila a prečo klub pomáha. Vyzbieraná suma bude s najvyššou pravdepodobnosťou štvorciferná.",
+      "tab_title": "Charita",
+      "tab_text": "Pomoc pre centrum LUNA",
+      "btn1_text": "Čítať článok",
+      "btn1_link": "clanky/bulko-solidarita-nie-je-len-klise/",
+      "btn2_text": "Výsledky",
+      "btn2_link": "#vysledky"
+    },
+    {
       "img": "img/g/j-152.jpg",
       "img_pos": "40% 40%",
       "kicker": "Juniori · Extraliga juniorov",
