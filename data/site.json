@@ -1,6 +1,20 @@
 {
   "slides": [
     {
+      "img": "img/h/muzi.jpg",
+      "img_pos": "40% 30%",
+      "kicker": "Muži · Extraliga",
+      "title": "Štyria strelci",
+      "title_em": "s 10 a viac gólmi",
+      "text": "Muži majú po 12 kolách extraligy štyroch hráčov s aspoň desiatimi gólmi: Michal Daranský 11, Timotej Kollár, Šimon Ondrášik a Erik Vojtek po 10. Po prestávke hrajú 6. 1. v Sabinove.",
+      "tab_title": "Muži",
+      "tab_text": "4 hráči s 10+ gólmi",
+      "btn1_text": "Štatistiky",
+      "btn1_link": "#vysledky",
+      "btn2_text": "Súpiska",
+      "btn2_link": "#supisky"
+    },
+    {
       "img": "uploads/clanky/charita-detva.jpg",
       "img_pos": "50% 45%",
       "kicker": "Klub · Charitatívny zápas",
@@ -79,20 +93,6 @@
       "text": "Mladší žiaci zdolali v Nemšovej Púchov 19:6, už po prvej tretine viedli 9:4. V druhom zápase prehrali s akadémiou 1. FBC Trenčín Levi 4:6. V tabuľke sú tretí, bod za lídrom.",
       "tab_title": "Mladší žiaci",
       "tab_text": "Výhra 19:6",
-      "btn1_text": "Výsledky",
-      "btn1_link": "#vysledky",
-      "btn2_text": "Súpiska",
-      "btn2_link": "#supisky"
-    },
-    {
-      "img": "img/g/d-75.jpg",
-      "img_pos": "55% 30%",
-      "kicker": "Dorast · Liga dorastencov Západ",
-      "title": "Derby",
-      "title_em": "po obrate 8:2",
-      "text": "Dorastenci zdolali v ARENE OSTROV akadémiu 1. FBC Trenčín 8:2. Za stavu 1:2 otočili, tretiu tretinu vyhrali 5:0. Samuel Bielik strelil hetrik a pridal dve asistencie. Tabuľku vedú o desať bodov.",
-      "tab_title": "Dorast",
-      "tab_text": "Výhra 8:2",
       "btn1_text": "Výsledky",
       "btn1_link": "#vysledky",
       "btn2_text": "Súpiska",
