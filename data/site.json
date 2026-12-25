@@ -1,6 +1,20 @@
 {
   "slides": [
     {
+      "img": "img/g/d-75.jpg",
+      "img_pos": "55% 30%",
+      "kicker": "Dorast · Narodeniny",
+      "title": "Šimon Pješčák",
+      "title_em": "15. narodeniny",
+      "text": "Obranca Šimon Pješčák dnes, na prvý sviatok vianočný, oslavuje 15. narodeniny. V lige dorastencov odohral všetkých 8 zápasov, strelil 3 góly a pridal 6 asistencií. Všetko najlepšie, Šimon!",
+      "tab_title": "Šimon Pješčák",
+      "tab_text": "15. narodeniny",
+      "btn1_text": "Súpiska",
+      "btn1_link": "#supisky",
+      "btn2_text": "Štatistiky",
+      "btn2_link": "#vysledky"
+    },
+    {
       "img": "img/gm/ts-018.jpg",
       "img_pos": "55% 25%",
       "kicker": "Muži · Extraliga",
@@ -80,20 +94,6 @@
       "tab_title": "Dorast",
       "tab_text": "8 výhier, skóre 94:29",
       "btn1_text": "Tabuľka",
-      "btn1_link": "#vysledky",
-      "btn2_text": "Súpiska",
-      "btn2_link": "#supisky"
-    },
-    {
-      "img": "img/tf/starsi-ziaci.jpg",
-      "img_pos": "76% 55%",
-      "kicker": "Starší žiaci · Liga starších žiakov Západ",
-      "title": "Jakub Mišák Janovič",
-      "title_em": "97 % zákrokov",
-      "text": "Brankár starších žiakov Jakub Mišák Janovič má v lige úspešnosť zákrokov 97,14 %, najvyššiu v klube. Z 35 striel inkasoval jediný gól a v Topoľčanoch chytal pri výhrach nad Púchovom aj akadémiou 1. FBC Trenčín.",
-      "tab_title": "Jakub Mišák Janovič",
-      "tab_text": "97,14 % zákrokov",
-      "btn1_text": "Štatistiky",
       "btn1_link": "#vysledky",
       "btn2_text": "Súpiska",
       "btn2_link": "#supisky"
