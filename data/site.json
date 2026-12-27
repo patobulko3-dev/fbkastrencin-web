@@ -1,6 +1,20 @@
 {
   "slides": [
     {
+      "img": "img/tf/starsi-ziaci.jpg",
+      "img_pos": "50% 40%",
+      "kicker": "Starší žiaci · Liga Západ",
+      "title": "Jakub Peřina",
+      "title_em": "17 gólov",
+      "text": "Útočník Jakub Peřina je s 24 bodmi najproduktívnejším hráčom starších žiakov. Za 10 zápasov strelil 17 gólov a pridal 7 asistencií. Tím je v lige starších žiakov Západ druhý s 22 bodmi.",
+      "tab_title": "Jakub Peřina",
+      "tab_text": "24 bodov (17+7)",
+      "btn1_text": "Štatistiky",
+      "btn1_link": "#vysledky",
+      "btn2_text": "Súpiska",
+      "btn2_link": "#supisky"
+    },
+    {
       "img": "img/g/d-03.jpg",
       "img_pos": "50% 35%",
       "kicker": "Dorast · Narodeniny",
@@ -79,20 +93,6 @@
       "text": "Juniori zdolali v ARENE OSTROV Prešov 4:3. Hostia stiahli vedenie 3:1, víťazný gól strelil dve minúty pred koncom Miroslav Slávik. Brankár Richard Ondriš zneškodnil 24 striel.",
       "tab_title": "Juniori",
       "tab_text": "Výhra 4:3",
-      "btn1_text": "Výsledky",
-      "btn1_link": "#vysledky",
-      "btn2_text": "Súpiska",
-      "btn2_link": "#supisky"
-    },
-    {
-      "img": "img/gm/sab-10.jpg",
-      "img_pos": "40% 30%",
-      "kicker": "Muži · Extraliga",
-      "title": "Výhra 9:3",
-      "title_em": "s hetrikom Oravca",
-      "text": "Muži zdolali v ARENE OSTROV Detvu 9:3, po druhej tretine viedli 7:3. Šimon Oravec strelil hetrik, Matúš Malík a Michal Daranský pridali gól a asistenciu. V tabuľke sú piati s 20 bodmi.",
-      "tab_title": "Muži",
-      "tab_text": "Výhra 9:3",
       "btn1_text": "Výsledky",
       "btn1_link": "#vysledky",
       "btn2_text": "Súpiska",
