@@ -1,6 +1,20 @@
 {
   "slides": [
     {
+      "img": "uploads/clanky/sedlacek-dorast.jpg",
+      "img_pos": "50% 40%",
+      "kicker": "Dorast · Liga dorastencov Západ",
+      "title": "Osem z ôsmich",
+      "title_em": "a cieľ MSR",
+      "text": "Dorastenci prezimujú bez prehry: 8 výhier zo 8 zápasov a skóre 94:29. Tréner Karol Sedláček hovorí o dráme v Nitre, derby s akadémiou aj o cieli postúpiť na majstrovstvá Slovenska.",
+      "tab_title": "Dorast",
+      "tab_text": "8 výhier, skóre 94:29",
+      "btn1_text": "Čítať článok",
+      "btn1_link": "clanky/sedlacek-dalsim-cielom-je-postup-na-msr/",
+      "btn2_text": "Výsledky",
+      "btn2_link": "#vysledky"
+    },
+    {
       "img": "img/tf/starsi-ziaci.jpg",
       "img_pos": "50% 40%",
       "kicker": "Starší žiaci · Liga Západ",
@@ -83,20 +97,6 @@
       "btn1_link": "clanky/bulko-solidarita-nie-je-len-klise/",
       "btn2_text": "Výsledky",
       "btn2_link": "#vysledky"
-    },
-    {
-      "img": "img/g/j-152.jpg",
-      "img_pos": "40% 40%",
-      "kicker": "Juniori · Extraliga juniorov",
-      "title": "Výhra 4:3",
-      "title_em": "v samom závere",
-      "text": "Juniori zdolali v ARENE OSTROV Prešov 4:3. Hostia stiahli vedenie 3:1, víťazný gól strelil dve minúty pred koncom Miroslav Slávik. Brankár Richard Ondriš zneškodnil 24 striel.",
-      "tab_title": "Juniori",
-      "tab_text": "Výhra 4:3",
-      "btn1_text": "Výsledky",
-      "btn1_link": "#vysledky",
-      "btn2_text": "Súpiska",
-      "btn2_link": "#supisky"
     },
     {
       "img": "img/h/nabor.jpg",
