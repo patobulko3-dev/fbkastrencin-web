@@ -1,6 +1,20 @@
 {
   "slides": [
     {
+      "img": "uploads/clanky/matejka-polsezona.jpg",
+      "img_pos": "50% 20%",
+      "kicker": "Muži · Extraliga",
+      "title": "Gól môže dať",
+      "title_em": "ktokoľvek",
+      "text": "Tréner mužov Juraj Matejka hodnotí prvú časť sezóny: piate miesto s 20 bodmi, tri vyrovnané formácie a cieľ play-off. Pochvalu si vyslúžili juniori Michal Daranský a Oliver Klč.",
+      "tab_title": "Muži",
+      "tab_text": "5. miesto, 20 bodov",
+      "btn1_text": "Čítať článok",
+      "btn1_link": "clanky/matejka-gol-u-nas-moze-dat-ktokolvek/",
+      "btn2_text": "Výsledky",
+      "btn2_link": "#vysledky"
+    },
+    {
       "img": "uploads/clanky/sedlacek-dorast.jpg",
       "img_pos": "50% 40%",
       "kicker": "Dorast · Liga dorastencov Západ",
@@ -83,20 +97,6 @@
       "btn1_link": "#vysledky",
       "btn2_text": "Súpiska",
       "btn2_link": "#supisky"
-    },
-    {
-      "img": "uploads/clanky/charita-detva.jpg",
-      "img_pos": "50% 45%",
-      "kicker": "Klub · Charitatívny zápas",
-      "title": "Solidarita",
-      "title_em": "nie je len klišé",
-      "text": "Charitatívny zápas s Detvou pomohol Azylovému centru LUNA. Patrik Bulko prezradil, ako sa myšlienka zrodila a prečo klub pomáha. Vyzbieraná suma bude s najvyššou pravdepodobnosťou štvorciferná.",
-      "tab_title": "Charita",
-      "tab_text": "Pomoc pre centrum LUNA",
-      "btn1_text": "Čítať článok",
-      "btn1_link": "clanky/bulko-solidarita-nie-je-len-klise/",
-      "btn2_text": "Výsledky",
-      "btn2_link": "#vysledky"
     },
     {
       "img": "img/h/nabor.jpg",
