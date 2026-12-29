@@ -14,3 +14,76 @@
   for = "/data/*"
   [headers.values]
     Cache-Control = "public, max-age=0, must-revalidate"
+
+# Starý web astrencinflorbal.sk → jediný web www.fbkastrencin.sk
+# (funguje, keď je astrencinflorbal.sk v Netlify pridaná ako alias domény)
+[[redirects]]
+  from = "https://astrencinflorbal.sk/c/peto-klapita-ahoj-po-troch-rokoch-245"
+  to = "https://www.fbkastrencin.sk/clanky/peto-klapita-ahoj-po-troch-rokoch/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "https://www.astrencinflorbal.sk/c/peto-klapita-ahoj-po-troch-rokoch-245"
+  to = "https://www.fbkastrencin.sk/clanky/peto-klapita-ahoj-po-troch-rokoch/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "https://astrencinflorbal.sk/c/asko-mi-navzdy-zostane-v-srdci-246"
+  to = "https://www.fbkastrencin.sk/clanky/asko-mi-navzdy-zostane-v-srdci/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "https://www.astrencinflorbal.sk/c/asko-mi-navzdy-zostane-v-srdci-246"
+  to = "https://www.fbkastrencin.sk/clanky/asko-mi-navzdy-zostane-v-srdci/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "https://astrencinflorbal.sk/c/ondrasik-minulost-sme-nechali-za-sebou-teraz-chceme-vysledky-247"
+  to = "https://www.fbkastrencin.sk/clanky/ondrasik-minulost-sme-nechali-za-sebou-teraz-chceme-vysledky/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "https://www.astrencinflorbal.sk/c/ondrasik-minulost-sme-nechali-za-sebou-teraz-chceme-vysledky-247"
+  to = "https://www.fbkastrencin.sk/clanky/ondrasik-minulost-sme-nechali-za-sebou-teraz-chceme-vysledky/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "https://astrencinflorbal.sk/c/denis-slosar-brankar-musi-byt-pokojny-a-verit-sebe-aj-spoluhracom-248"
+  to = "https://www.fbkastrencin.sk/clanky/denis-slosar-brankar-musi-byt-pokojny-a-verit-sebe-aj-spoluhracom/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "https://www.astrencinflorbal.sk/c/denis-slosar-brankar-musi-byt-pokojny-a-verit-sebe-aj-spoluhracom-248"
+  to = "https://www.fbkastrencin.sk/clanky/denis-slosar-brankar-musi-byt-pokojny-a-verit-sebe-aj-spoluhracom/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "https://astrencinflorbal.sk/c/bielik-hlasi-navrat-z-finska-249"
+  to = "https://www.fbkastrencin.sk/clanky/bielik-hlasi-navrat-z-finska/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "https://www.astrencinflorbal.sk/c/bielik-hlasi-navrat-z-finska-249"
+  to = "https://www.fbkastrencin.sk/clanky/bielik-hlasi-navrat-z-finska/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "https://astrencinflorbal.sk/clanky*"
+  to = "https://www.fbkastrencin.sk/clanky/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "https://www.astrencinflorbal.sk/clanky*"
+  to = "https://www.fbkastrencin.sk/clanky/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "https://astrencinflorbal.sk/*"
+  to = "https://www.fbkastrencin.sk/"
+  status = 301
+  force = true
+[[redirects]]
+  from = "https://www.astrencinflorbal.sk/*"
+  to = "https://www.fbkastrencin.sk/"
+  status = 301
+  force = true
