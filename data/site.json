@@ -1,6 +1,20 @@
 {
   "slides": [
     {
+      "img": "uploads/clanky/rajcan-ziaci.jpg",
+      "img_pos": "50% 45%",
+      "kicker": "Žiaci · Liga Západ",
+      "title": "Nielen športovca",
+      "title_em": "ale aj človeka",
+      "text": "Starší žiaci sú v Lige Západ druhí s 22 bodmi, mladší tretí len bod za lídrom. Tréner Štefan Rajčan hodnotí jeseň a vysvetľuje, prečo ho viac ako výsledky zaujíma herný progres.",
+      "tab_title": "Žiaci",
+      "tab_text": "2. a 3. miesto",
+      "btn1_text": "Čítať článok",
+      "btn1_link": "clanky/rajcan-chceme-vychovat-nielen-dobreho-sportovca-ale-aj-cloveka/",
+      "btn2_text": "Výsledky",
+      "btn2_link": "#vysledky"
+    },
+    {
       "img": "uploads/clanky/matejka-polsezona.jpg",
       "img_pos": "50% 20%",
       "kicker": "Muži · Extraliga",
@@ -79,20 +93,6 @@
       "text": "Matúš Malík je so 16 bodmi najproduktívnejším hráčom mužov v extralige. Za 12 zápasov strelil 5 gólov a pridal 11 asistencií, čo je viac ako dvojnásobok ktoréhokoľvek spoluhráča.",
       "tab_title": "Matúš Malík",
       "tab_text": "16 bodov (5+11)",
-      "btn1_text": "Štatistiky",
-      "btn1_link": "#vysledky",
-      "btn2_text": "Súpiska",
-      "btn2_link": "#supisky"
-    },
-    {
-      "img": "img/h/muzi.jpg",
-      "img_pos": "40% 30%",
-      "kicker": "Muži · Extraliga",
-      "title": "Štyria strelci",
-      "title_em": "s 10 a viac gólmi",
-      "text": "Muži majú po 12 kolách extraligy štyroch hráčov s aspoň desiatimi gólmi: Michal Daranský 11, Timotej Kollár, Šimon Ondrášik a Erik Vojtek po 10. Po prestávke hrajú 6. 1. v Sabinove.",
-      "tab_title": "Muži",
-      "tab_text": "4 hráči s 10+ gólmi",
       "btn1_text": "Štatistiky",
       "btn1_link": "#vysledky",
       "btn2_text": "Súpiska",
