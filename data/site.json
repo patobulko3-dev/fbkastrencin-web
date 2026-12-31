@@ -1,6 +1,20 @@
 {
   "slides": [
     {
+      "img": "img/a/lido-31.jpg",
+      "img_pos": "50% 40%",
+      "kicker": "Muži · Extraliga",
+      "title": "Prvý domáci",
+      "title_em": "zápas roka 2027",
+      "text": "Muži otvoria domácu časť roka 2027 v sobotu 9. januára o 18:00 v ARENA OSTROV. Súperom bude tretí ŠK LIDO Prírodovedec Ružinov s 25 bodmi, náš tím je piaty s 20 bodmi. Príďte nás povzbudiť!",
+      "tab_title": "Muži",
+      "tab_text": "So 9. 1. o 18:00",
+      "btn1_text": "Program",
+      "btn1_link": "#vysledky",
+      "btn2_text": "Súpiska",
+      "btn2_link": "#supisky"
+    },
+    {
       "img": "uploads/clanky/rajcan-ziaci.jpg",
       "img_pos": "50% 45%",
       "kicker": "Žiaci · Liga Západ",
@@ -83,20 +97,6 @@
       "btn1_link": "#supisky",
       "btn2_text": "Štatistiky",
       "btn2_link": "#vysledky"
-    },
-    {
-      "img": "img/gm/ts-018.jpg",
-      "img_pos": "55% 25%",
-      "kicker": "Muži · Extraliga",
-      "title": "Matúš Malík",
-      "title_em": "11 asistencií",
-      "text": "Matúš Malík je so 16 bodmi najproduktívnejším hráčom mužov v extralige. Za 12 zápasov strelil 5 gólov a pridal 11 asistencií, čo je viac ako dvojnásobok ktoréhokoľvek spoluhráča.",
-      "tab_title": "Matúš Malík",
-      "tab_text": "16 bodov (5+11)",
-      "btn1_text": "Štatistiky",
-      "btn1_link": "#vysledky",
-      "btn2_text": "Súpiska",
-      "btn2_link": "#supisky"
     },
     {
       "img": "img/h/nabor.jpg",
