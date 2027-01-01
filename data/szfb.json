@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T13:31:52.409Z",
+ "updated": "2027-01-01T21:39:41.564Z",
  "season": "2026/27",
  "cats": {
   "muzi": {
@@ -3066,24 +3066,49 @@
     ]
    ],
    [
-    "VYSKOČ, Luboš",
+    "DARANSKÝ, Michal",
     [
-     "1",
-     "0",
-     "0",
-     "0",
+     "7",
+     "2",
+     "5",
+     "7",
      "0"
     ],
     [
-     "Iné ligy|98|75|37|112|24",
-     "Turnaje|18|4|0|4|6"
+     "Extraliga|13|11|4|15|2",
+     "Iné ligy|206|185|117|302|4",
+     "Turnaje|51|30|11|41|4"
     ],
     [
      [
-      "vs. Oxdog Snipers Bratislava",
-      "13.09",
-      "6:7 pp",
+      "vs. FaBK ATU Košice",
+      "20.12",
+      "3:6",
       "0+0"
+     ],
+     [
+      "@ ŠK LIDO Alfa Business Partnership Prírodovedec Ružinov",
+      "26.11",
+      "6:7 pp",
+      "1+2"
+     ],
+     [
+      "@ FBC Grasshoppers AC UNIZA Žilina",
+      "22.11",
+      "8:4",
+      "0+0"
+     ],
+     [
+      "@ Oxdog Snipers Bratislava",
+      "08.11",
+      "11:6",
+      "1+0"
+     ],
+     [
+      "@ 1. FBC Trenčín",
+      "25.10",
+      "3:8",
+      "0+1"
      ]
     ]
    ],
@@ -3135,49 +3160,24 @@
     ]
    ],
    [
-    "DARANSKÝ, Michal",
+    "VYSKOČ, Luboš",
     [
-     "7",
-     "2",
-     "5",
-     "7",
+     "1",
+     "0",
+     "0",
+     "0",
      "0"
     ],
     [
-     "Extraliga|13|11|4|15|2",
-     "Iné ligy|206|185|117|302|4",
-     "Turnaje|51|30|11|41|4"
+     "Iné ligy|98|75|37|112|24",
+     "Turnaje|18|4|0|4|6"
     ],
     [
      [
-      "vs. FaBK ATU Košice",
-      "20.12",
-      "3:6",
-      "0+0"
-     ],
-     [
-      "@ ŠK LIDO Alfa Business Partnership Prírodovedec Ružinov",
-      "26.11",
+      "vs. Oxdog Snipers Bratislava",
+      "13.09",
       "6:7 pp",
-      "1+2"
-     ],
-     [
-      "@ FBC Grasshoppers AC UNIZA Žilina",
-      "22.11",
-      "8:4",
       "0+0"
-     ],
-     [
-      "@ Oxdog Snipers Bratislava",
-      "08.11",
-      "11:6",
-      "1+0"
-     ],
-     [
-      "@ 1. FBC Trenčín",
-      "25.10",
-      "3:8",
-      "0+1"
      ]
     ]
    ],
