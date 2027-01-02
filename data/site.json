@@ -1,6 +1,20 @@
 {
   "slides": [
     {
+      "img": "img/gm/sab-40.jpg",
+      "img_pos": "65% 35%",
+      "kicker": "Muži · Extraliga",
+      "title": "Rok 2027",
+      "title_em": "začíname v Sabinove",
+      "text": "Muži odohrajú prvý zápas roka 2027 v stredu 6. januára o 15:00 v Predator Aréne Sabinov. Domáci Predator je v tabuľke ôsmy so 17 bodmi, náš tím je piaty s 20 bodmi.",
+      "tab_title": "Muži",
+      "tab_text": "St 6. 1. o 15:00",
+      "btn1_text": "Program",
+      "btn1_link": "#vysledky",
+      "btn2_text": "Súpiska",
+      "btn2_link": "#supisky"
+    },
+    {
       "img": "img/g/j-152.jpg",
       "img_pos": "50% 40%",
       "kicker": "Juniori · Extraliga juniorov",
@@ -83,20 +97,6 @@
       "btn1_link": "#vysledky",
       "btn2_text": "Súpiska",
       "btn2_link": "#supisky"
-    },
-    {
-      "img": "img/g/d-03.jpg",
-      "img_pos": "50% 35%",
-      "kicker": "Dorast · Narodeniny",
-      "title": "Martin Fusi",
-      "title_em": "15. narodeniny",
-      "text": "Obranca Martin Fusi dnes, na druhý sviatok vianočný, oslavuje 15. narodeniny. V lige dorastencov odohral 7 zápasov a pripísal si 1 asistenciu. Všetko najlepšie, Martin!",
-      "tab_title": "Martin Fusi",
-      "tab_text": "15. narodeniny",
-      "btn1_text": "Súpiska",
-      "btn1_link": "#supisky",
-      "btn2_text": "Štatistiky",
-      "btn2_link": "#vysledky"
     },
     {
       "img": "img/h/nabor.jpg",
